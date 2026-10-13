@@ -1,0 +1,16 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';
+import {verifyProductionPackage} from '../verify-production-package.mjs';
+import {verifyReleasedSnapshot} from '../../src/lib/released-snapshot.ts';
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const latest=JSON.parse(fs.readFileSync('artifacts/production-release/latest.json','utf8'));
+if(process.platform!=='linux'||latest.platform!=='linux'||latest.linuxValidated!==true)throw Error('LINUX_VALIDATION_REQUIRED');
+verifyProductionPackage(latest.package);
+verifyReleasedSnapshot(fs.readFileSync(path.join(latest.package,'release-content/quran.json')));
+const bytes=fs.readFileSync(latest.archive);if(sha(bytes)!==latest.sha256)throw Error('ARCHIVE_HASH_MISMATCH');
+const out='artifacts/ci/export';fs.mkdirSync(out,{recursive:true});
+if(fs.readdirSync(out).length)throw Error('EXPORT_FOLDER_MUST_BE_EMPTY');
+fs.copyFileSync(latest.archive,path.join(out,'quranverse-linux.tar.gz'));
+const report={platform:latest.platform,node:latest.node,buildId:latest.buildId,sha256:latest.sha256,archiveBytes:latest.archiveBytes,runtimeBytes:latest.runtimeBytes,files:latest.files,authorizedSnapshot:true,newApproval:false,build:JSON.parse(fs.readFileSync(path.join(latest.release,'build-resources.json'),'utf8')),runtime:JSON.parse(fs.readFileSync('artifacts/production-release/resource-results.json','utf8')),corpus:JSON.parse(fs.readFileSync('artifacts/ci/corpus.json','utf8')),scope:'GitHub Ubuntu runner; not Hostinger equivalence, physical GPU or HTTPS validation'};
+fs.writeFileSync(path.join(out,'validation.json'),JSON.stringify(report,null,2));
+fs.writeFileSync(path.join(out,'SHA256SUMS'),`${sha(bytes)}  quranverse-linux.tar.gz\n${sha(fs.readFileSync(path.join(out,'validation.json')))}  validation.json\n`);
+console.log(JSON.stringify({archiveBytes:bytes.length,sha256:latest.sha256,artifactFiles:3,retentionDays:1}));

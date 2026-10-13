@@ -1,0 +1,110 @@
+/* Selected reading surfaces only. World and standalone scene/studio layouts are excluded. */
+/* Font faces are loaded globally; OFL-1.1 notices remain in public/fonts. */
+.premium-layout{font-family:'QV Plex Arabic',Tahoma,'Segoe UI',Arial,sans-serif}
+.premium-layout :is(button,input,select,textarea){font-family:inherit}
+/* All navigation and menu controls, including non-premium routes and native lists. */
+.app-shell :is(nav,nav a,nav button,.mobile-menu-button,button,select,option,optgroup,[role='menu'],[role='menuitem'],[role='listbox'],[role='option'],summary){font-family:'QV Plex Arabic',Tahoma,'Segoe UI',Arial,sans-serif}
+.premium-layout .brand small,.premium-page .status-grid small{font-family:'QV Plex Arabic',Tahoma,sans-serif}
+.premium-layout :is(.home-hero h1,.kinetic-heading,.home-map-section h2,.home-journey h2,.sources-heading h1,.surah-hero h1){font-family:'QV Amiri','Traditional Arabic',Tahoma,serif;font-weight:400;letter-spacing:0}
+/* Canonical Quran and tafsir use their previous font, never the new UI font. */
+.premium-layout .verified-text{font-family:Tahoma,'Segoe UI',Arial,sans-serif}
+.app-shell.premium-layout,.app-shell:has(.mapped-preview-page){--ivory:#faf5e9;--emerald:#083b31;--champagne:#d6b576;--motion-fast:160ms;--motion-enter:650ms;--motion-ease:cubic-bezier(.16,.8,.3,1);display:block;background:#f6f1e6;color:#133d33}
+.app-shell.premium-layout .sidebar,.app-shell:has(.mapped-preview-page) .sidebar{position:relative;inset:auto;width:100%;padding:19px 3.5vw;display:flex;flex-direction:row;align-items:center;gap:24px;background:#fbf7ee;color:#123c32;border-bottom:1px solid #d8c6a7;flex-wrap:nowrap}
+.premium-layout .brand,.app-shell:has(.mapped-preview-page) .brand{font-family:Georgia,'Times New Roman',serif;font-size:27px;font-weight:400;white-space:nowrap}
+.premium-layout .brand-icon,.app-shell:has(.mapped-preview-page) .brand-icon{border-radius:50% 50% 8px 8px;border-color:#b69a5e;color:#a88442;background:transparent}
+.premium-layout .brand small,.app-shell:has(.mapped-preview-page) .brand small{font-size:9px;color:#66776b;letter-spacing:0}
+.premium-layout .sidebar-label,.premium-layout .sidebar-note,.premium-layout .sidebar-footer,.premium-layout .topbar,.app-shell:has(.mapped-preview-page) :is(.sidebar-label,.sidebar-note,.sidebar-footer,.topbar){display:none}
+.premium-layout .sidebar nav,.app-shell:has(.mapped-preview-page) .sidebar nav{display:flex;gap:4px;margin:0 auto;flex-wrap:wrap;justify-content:center;order:1}
+.premium-layout .sidebar>.sound-control,.app-shell:has(.mapped-preview-page) .sidebar>.sound-control{order:2;margin:0}
+.premium-layout .nav-link,.app-shell:has(.mapped-preview-page) .nav-link{color:#506256;padding:10px 11px;min-height:44px;margin:0;gap:7px;border:1px solid transparent;border-radius:0;font-size:12px;transition:background var(--motion-fast),color var(--motion-fast)}
+.premium-layout .nav-link svg,.app-shell:has(.mapped-preview-page) .nav-link svg{display:none}
+.premium-layout .nav-link span,.app-shell:has(.mapped-preview-page) .nav-link span{display:none}
+.premium-layout .nav-link.active,.app-shell:has(.mapped-preview-page) .nav-link.active{color:#123c32;background:transparent;border-bottom-color:#b38f4b;font-weight:bold}
+.premium-layout .nav-link:hover,.app-shell:has(.mapped-preview-page) .nav-link:hover{background:#ece4d2;color:#123c32}
+.premium-layout .nav-link,.app-shell:has(.mapped-preview-page) .nav-link{font-size:13px}
+.premium-layout .main-shell,.app-shell:has(.mapped-preview-page) .main-shell{margin:0;width:100%;min-width:0}
+.premium-layout main,.app-shell:has(.mapped-preview-page) main{max-width:1600px;padding:40px 4vw 70px}
+.premium-layout.home-layout main{padding:0;max-width:none}
+.premium-layout .page-footer,.app-shell:has(.mapped-preview-page) .page-footer{border-top:1px solid #d9cba9;background:#ede7d9;color:#4d6557;padding:26px 4vw}
+.premium-page :is(h1,h2,h3){font-weight:500;line-height:1.7}
+.premium-page :is(.content-panel,.notice){border-color:#e4d6b9;border-radius:16px}
+.premium-page .content-panel{background:#fffaf0;padding:30px;box-shadow:0 15px 50px -30px #4b392733}
+.premium-page .notice{background:#f1e8d5;color:#796235;margin-block:22px 30px}
+.premium-page .notice p{font-size:13px}
+.premium-page .pending-badge{background:#f3e6c9;color:#745720;border:1px solid #e5d1a7;border-radius:30px;padding:5px 12px}
+.premium-page .primary-button{background:#124b3e;color:#fff7e7;border-radius:8px;padding:12px 18px;min-height:44px}
+.premium-page :is(select,input){background:#fffdf8;border-color:#d6c5a2;min-height:46px;border-radius:8px}
+.premium-page summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:12px;padding:12px 0;color:#80652e;font-size:12px}
+.premium-page summary:before{content:'＋';font-size:18px;line-height:1}
+.premium-page details[open]>summary:before{content:'−'}
+.premium-page summary:focus-visible{outline:3px solid #a67c36;outline-offset:4px}
+.premium-page details[open]>:not(summary){animation:premium-detail var(--motion-enter) var(--motion-ease) backwards}
+.premium-page .home-revealed{animation:premium-detail var(--motion-enter) var(--motion-ease) var(--home-reveal-delay,0ms) backwards}
+@keyframes premium-detail{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:none}}
+/* Reading first: a paper-like opening, deliberate blank state, controls kept close. */
+.reader-page .breadcrumb{font-size:12px;color:#7b714f;margin-bottom:20px}
+.reader-page .surah-hero{position:relative;isolation:isolate;border:1px solid #d6bd87;border-radius:90px 90px 14px 14px;background:radial-gradient(ellipse at 50% 0,#ead6a754,transparent 65%),#fff9ec;text-align:center;padding:40px 28px 24px;overflow:hidden}
+.reader-page .surah-hero:before,.reader-page .surah-hero:after{content:'✧';position:absolute;top:30px;font:110px Georgia,serif;color:#b6914645;z-index:-1}
+.reader-page .surah-hero:before{inset-inline-start:9%}.reader-page .surah-hero:after{inset-inline-end:9%}
+.reader-page .surah-hero h1{font-family:'Traditional Arabic',Tahoma,serif;font-size:clamp(42px,4.8vw,65px);margin:10px 0;line-height:1.5}
+.reader-page .section-kicker{color:#96713d;font-size:11px}
+.reader-page .surah-navigation{position:static;justify-content:center;gap:28px;margin:24px 0 0}
+.reader-page .surah-navigation a{min-width:100px;min-height:44px;justify-content:space-between;border:1px solid #dbcaab;border-radius:30px;background:#fbf4e5;padding:8px 18px}
+.reader-page .reading-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.reader-page .panel-heading{padding-bottom:20px;border-bottom:1px solid #e8dbc2}
+.reader-page .panel-heading h2{font-size:19px}
+.reader-page .empty-state{padding:58px 15px 70px;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.reader-page .empty-icon{background:#f0e5cc;color:#aa8543;width:70px;height:70px;border-radius:50%;display:grid;place-items:center}
+.reader-page .empty-state h3{font-size:25px;margin:22px 0 8px;color:#355447}
+.reader-page .empty-state p,.reader-page .tafsir-placeholder p{font-size:13px;line-height:2.2;color:#6e786a}
+.reader-page .empty-state a{font-size:12px;color:#8b692e;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid #d5bb80}
+.reader-page .tafsir-form{margin-top:24px;gap:15px}.reader-page .tafsir-form label{font-size:12px}
+.reader-page .verse-context{background:#f1e8d6;color:#73613e;margin-top:24px;padding:13px 18px;border-radius:8px}
+.reader-page .tafsir-placeholder{padding:32px 12px}.reader-page .verified-text{font-size:25px;line-height:2.3}
+/* Sources dashboard: recorded metadata, never decorative approval indicators. */
+.sources-page .sources-heading{position:relative;isolation:isolate;min-height:270px;border-radius:18px;background:#07382e;color:#fff6e3;padding:46px;overflow:hidden;align-items:center;margin:0}
+.sources-page .sources-heading:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent,#052f29 75%),url('/artwork/emerald-courtyard.webp') left center/cover;opacity:.72}
+.sources-page .sources-heading h1{font-size:clamp(30px,3.2vw,46px);margin:12px 0}
+.sources-page .sources-heading p{font-size:14px;color:#d3d7c4;max-width:520px}.sources-page .sources-heading .section-kicker{color:#dcc188}
+.sources-page .sources-heading>svg{color:#ecd09a;opacity:.8}
+.sources-page .source-grid{gap:24px;margin-top:28px}
+.sources-page .source-card{position:relative;padding-inline-start:112px;overflow:hidden}
+.sources-page .source-card>.document-spine{position:absolute;inset-inline-start:25px;top:32px;width:58px;height:83px;border-radius:4px 9px 9px 4px;background:#184d3f;color:#e6c489;border:1px solid #a98a51;box-shadow:5px 4px 0 #ded1b5;display:grid;place-items:center}
+.sources-page .source-card h2{font-size:23px;line-height:1.8;margin:18px 0 8px}
+.sources-page .source-card>.pending-badge{float:none;display:inline-block;font-size:10px}
+.sources-page .source-card>p{font-size:12px;color:#727a68;line-height:2}
+.sources-page .source-card dl{border-top:1px solid #e4d7ba;padding-top:14px;margin:0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}
+.sources-page .source-card dt,.sources-page .source-card dd{font-size:11px;margin:0}.sources-page .source-card dd{overflow-wrap:anywhere}
+.sources-page .verification-panel{margin-top:24px}.sources-page .verification-panel h2{font-size:22px;margin:0 0 20px}
+.sources-page .status-grid{background:#f5ecd9;border-radius:12px}.sources-page .status-grid p{font:26px Georgia,Tahoma,serif;color:#63532f;padding:20px 10px;margin:0;border-inline-end:1px solid #e2d3b1;text-align:center}.sources-page .status-grid p:last-child{border:0}.sources-page .status-grid small{display:block;font:11px/2 Tahoma,sans-serif;color:#7c755d}
+.sources-page .review-steps{gap:24px;margin:26px 0 32px;padding:0;list-style:none;grid-template-columns:repeat(4,1fr)}
+.sources-page .review-steps li{position:relative;color:#5b695a;font-size:12px;padding-inline-end:18px;border-inline-end:1px solid #dcc99f}
+.sources-page .review-steps li:last-child{border:0}.sources-page .review-steps li>span{background:#eee1c5;color:#8b6b35;width:40px;height:40px;border:1px solid #d9be87;margin-bottom:15px}
+.sources-page .subtle{color:#687463}
+@media(min-width:761px) and (max-width:1150px){.app-shell.premium-layout .sidebar,.app-shell:has(.mapped-preview-page) .sidebar{flex-wrap:wrap;gap:12px}.premium-layout .sidebar nav,.app-shell:has(.mapped-preview-page) .sidebar nav{order:3;width:100%}.premium-layout .sidebar>.sound-control,.app-shell:has(.mapped-preview-page) .sidebar>.sound-control{margin-inline-start:auto}}
+@media(max-width:760px){
+ .app-shell.premium-layout .sidebar,.app-shell:has(.mapped-preview-page) .sidebar{display:block;padding:17px 20px}
+ .premium-layout .brand,.app-shell:has(.mapped-preview-page) .brand{font-size:24px}
+ .premium-layout .sidebar nav,.app-shell:has(.mapped-preview-page) .sidebar nav{display:none;margin-top:14px}
+ .premium-layout .sidebar nav.is-open,.app-shell:has(.mapped-preview-page) .sidebar nav.is-open{display:grid;grid-template-columns:1fr 1fr}
+ .premium-layout .sidebar>.sound-control,.app-shell:has(.mapped-preview-page) .sidebar>.sound-control{margin-top:12px}
+ .premium-layout main,.app-shell:has(.mapped-preview-page) main{padding:25px 16px 40px}
+ .premium-layout.home-layout main{padding:0}.premium-page .content-panel{padding:22px 18px}
+ .reader-page .reading-grid{grid-template-columns:1fr}.reader-page .surah-hero{padding:28px 16px 20px;border-radius:60px 60px 12px 12px}.reader-page .surah-hero:before,.reader-page .surah-hero:after{font-size:60px;top:35px}
+ .reader-page .empty-state{min-height:300px;padding:30px 0}.reader-page .empty-state h3{font-size:22px}.reader-page .tafsir-form{display:flex;flex-direction:column;align-items:stretch}
+ .sources-page .sources-heading{padding:30px 23px;min-height:280px}.sources-page .sources-heading>svg{display:none}.sources-page .sources-heading p{font-size:12px}.sources-page .source-card{padding-top:120px}.sources-page .source-card>.document-spine{top:25px;inset-inline-start:25px}.sources-page .source-card h2{font-size:21px}.sources-page .source-card dl{grid-template-columns:1fr;gap:7px}.sources-page .source-card dd{margin-bottom:10px}.sources-page .review-steps{grid-template-columns:1fr 1fr;gap:24px 16px}.sources-page .status-grid p{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){.premium-page *,.premium-layout .nav-link{animation:none!important;transition:none!important}}
+
+/* Whole marketing text containers only; source states, verse/tafsir passages stay still. */
+.premium-layout :is(.home-map-section h2,.home-start h2,.home-journey h2).home-revealed{animation:premium-text-enter 700ms var(--motion-ease) backwards}
+@keyframes premium-text-enter{from{opacity:.2;transform:translateY(24px)}to{opacity:1;transform:none}}
+.premium-layout .nav-link{transition:color 180ms ease,text-decoration-color 180ms ease;text-underline-offset:7px;text-decoration:underline;text-decoration-color:transparent}
+.premium-layout .nav-link:is(:hover,:focus-visible){text-decoration-color:currentColor}
+@media(prefers-reduced-motion:reduce){.premium-layout :is(.home-map-section h2,.home-start h2,.home-journey h2).home-revealed{animation:none!important}}
+
+/* Owner-approved Book & Arch identity. Preserve header layout and responsive sizing. */
+.app-shell .sidebar .brand{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.app-shell .sidebar .brand-icon{border:0;border-radius:0;background:transparent;color:inherit}
+.app-shell .sidebar .brand-icon>svg{width:40px;height:40px}
+

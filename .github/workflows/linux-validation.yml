@@ -1,0 +1,60 @@
+name: Private Ubuntu validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-linux-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: ${{ github.event.repository.private == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      QURANVERSE_RELEASE_MODE: public
+      QURANVERSE_LOCAL_PREVIEW: ''
+      QURANVERSE_LOCAL_WORLDS: ''
+      PAYPAL_SANDBOX_ENABLED: 'false'
+    steps:
+      - name: Checkout approved private tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Node 24 LTS
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify exact approved source inventory
+        run: node scripts/ci/verify-source.mjs
+      - name: Provision pinned pnpm inside ephemeral runner only
+        run: |
+          corepack pnpm --version
+          test "$(corepack pnpm --version)" = 11.25.0
+      - name: Native Ubuntu build and extracted runtime validation
+        run: bash deploy/build-linux.sh
+      - name: Advisory audit
+        run: corepack pnpm audit --prod
+      - name: Install Chromium on runner only
+        run: corepack pnpm exec playwright install chromium
+      - name: Bilingual browser regression
+        run: corepack pnpm exec playwright test --config=ci/playwright.config.ts
+      - name: Bounded resource measurements
+        run: node scripts/ci/measure.mjs
+      - name: Seal verified artifact allowlist
+        run: node scripts/ci/seal-artifacts.mjs
+      - name: Retain verified Linux archive and numeric summaries only
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: quranverse-linux-validated
+          path: artifacts/ci/export/*
+          if-no-files-found: error
+          retention-days: 1
+          include-hidden-files: false

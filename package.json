@@ -1,0 +1,45 @@
+{
+  "name": "quranverse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "audit:content": "node scripts/audit-content.mjs",
+    "measure:world": "node scripts/measure-world.mjs",
+    "db:init": "node scripts/db-init.mjs",
+    "measure:discovery": "node scripts/measure-discovery.mjs",
+    "db:backup": "node scripts/db-backup.mjs",
+    "inspect:project": "node scripts/inspect-project.mjs"
+  },
+  "dependencies": {
+    "@paypal/paypal-server-sdk": "2.5.0",
+    "@paypal/react-paypal-js": "10.6.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.1",
+    "lucide-react": "1.53.0",
+    "next": "16.4.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.6.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.186.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2"
+  }
+}

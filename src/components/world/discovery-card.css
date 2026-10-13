@@ -1,0 +1,44 @@
+/* Selected-surah details: primary actions stay visible; supporting material opens on demand. */
+.discovery-card {
+  min-width: 0;
+  color: #d4ded5;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.discovery-card .world-panel-kicker { font-size: 11px; color: #adc2b6; }
+.world-discovery .discovery-card h2 { font-size: 29px; margin: 4px 0 16px; line-height: 1.6; }
+.discovery-card .discovery-facts { gap: 12px; margin: 0 0 20px; }
+.discovery-card .discovery-facts dt { font-size: 11px; color: #a8bfb2; }
+.discovery-card .discovery-facts dd { margin: 3px 0 0; font-size: 16px; line-height: 1.5; }
+.world-discovery .discovery-card p { font-size: 12px; line-height: 1.95; margin: 8px 0; color: #b3c5bb; }
+.discovery-card .world-enter { min-height: 46px; font-size: 13px; padding: 10px 14px; }
+.discovery-card .world-content-state { font-size: 11px; line-height: 1.9; margin: 12px 0 17px; gap: 7px; }
+.discovery-card .world-content-state strong { color: #d6c28c; }
+.discovery-card .discovery-journeys { margin: 0 0 16px; }
+.discovery-card .discovery-journey { padding: 13px 14px; gap: 6px; border-color: #b9a0d257; }
+.discovery-card .discovery-journey > span { display: flex; gap: 8px; align-items: center; font-size: 13px; padding-inline-end: 17px; }
+.discovery-card .discovery-journey strong { font-size: 12px; padding-inline-end: 17px; padding-left: 0; }
+.discovery-card .discovery-journey small { font-size: 11px; line-height: 1.8; color: #b9c9be; }
+.discovery-card .discovery-actions { display: block; max-width: none; }
+.discovery-card .discovery-actions .world-button {
+  width: 100%; min-height: 44px; padding: 9px 12px; font-size: 12px;
+  justify-content: space-between; color: #cfdbce; background: #ffffff04; border-color: #a8bdac30;
+}
+.discovery-card .discovery-actions .world-button:hover { background: #ffffff0b; }
+.discovery-card .discovery-actions .world-button > span { font: 20px/1 "Segoe UI", sans-serif; color: #e5cf94; }
+.world-discovery .discovery-card h3 { font-size: 13px; line-height: 1.8; margin: 12px 0 7px; }
+.discovery-card .discovery-topics { margin-top: 10px; padding: 2px 12px 13px; border: 1px solid #b3c0a916; }
+.discovery-card .discovery-pending { border-inline-start: 2px solid #b7a16f; border-right: 0; padding-inline-start: 10px; padding-right: 0; }
+.discovery-card .discovery-footnote { font-size: 11px !important; }
+.discovery-card .discovery-graph-link { width: 100%; min-height: 44px; font-size: 12px; margin-top: 7px; }
+.discovery-card .discovery-evidence { padding-inline-start: 16px; font-size: 11px; line-height: 1.9; }
+.discovery-card .discovery-evidence a { text-decoration: underline; text-underline-offset: 3px; }
+.discovery-card .discovery-return { display: block; min-height: 44px; margin-top: 8px; font-size: 12px; }
+.discovery-card :is(button, a):focus-visible { outline: 3px solid #e5cf94; outline-offset: 3px; }
+@media (max-width: 900px) {
+  .discovery-card .discovery-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .discovery-card .discovery-facts div:last-child { grid-column: auto; }
+  .discovery-card .discovery-journey { max-width: none; }
+  .world-discovery .discovery-card h2 { font-size: 28px; }
+}
+.discovery-card .discovery-facts{border-block:1px solid #bdc7a62c;padding-block:13px;gap:12px}.discovery-card .discovery-facts dd{font-size:15px}.discovery-card a,.discovery-card button{transition:background 170ms ease,border-color 170ms ease}.discovery-card .discovery-journey:hover{border-color:#e7ce93}.discovery-card .discovery-tabs button{min-height:44px}

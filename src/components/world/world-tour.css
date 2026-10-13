@@ -1,0 +1,22 @@
+.world-tour { margin: 0 0 1rem; color: #e9ece7; }
+.world-tour-help { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .7rem; margin-bottom: .5rem; border: 1px solid #52615d; border-radius: .6rem; background: #142522; color: #d4e5df; font: inherit; font-size: .8rem; cursor: pointer; }
+.world-tour-panel { display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; padding: 1rem 1.2rem; border: 1px solid #61745f; border-inline-start: 3px solid #cfb575; border-radius: .8rem; background: linear-gradient(115deg, #182b27, #12221f); }
+.world-tour-copy { min-width: 0; max-width: 52rem; }
+.world-tour-counter { display: inline-flex; align-items: center; gap: .4rem; color: #d6bf88; font-size: .72rem; }
+.world-tour-copy h2 { margin: .3rem 0; font-size: 1rem; font-weight: 700; line-height: 1.7; }
+.world-tour-copy p { margin: 0; color: #d2dbd7; font-size: .86rem; line-height: 1.9; }
+.world-tour-copy small { display: block; margin-top: .2rem; color: #adbbb5; font-size: .75rem; line-height: 1.7; }
+.world-tour-actions { display: flex; flex-wrap: wrap; flex-shrink: 0; align-items: center; gap: .4rem; }
+.world-tour-actions button { min-height: 42px; border: 1px solid #57685d; border-radius: .55rem; background: #1b302a; padding: .45rem .8rem; color: #e8ece7; font: inherit; font-size: .8rem; cursor: pointer; }
+.world-tour-actions button.world-tour-primary { color: #14231d; background: #d3b778; border-color: #d3b778; font-weight: 700; }
+.world-tour-actions button.world-tour-skip { display: inline-flex; align-items: center; gap: .25rem; border-color: transparent; background: transparent; color: #c4d0c8; }
+.world-tour-actions button:disabled { opacity: .4; cursor: default; }
+.world-tour button:focus-visible { outline: 3px solid #f0d59b; outline-offset: 3px; }
+.world-tour-target { outline: 2px solid #e3c887 !important; outline-offset: 5px; }
+.world-tour-storage { margin: .4rem 0 0; color: #d8c495; font-size: .75rem; }
+@media (max-width: 700px) {
+  .world-tour-panel { display: block; padding: .85rem; }
+  .world-tour-actions { margin-top: .7rem; }
+  .world-tour-actions button { min-height: 44px; }
+  .world-tour-copy p { font-size: .8rem; line-height: 1.8; }
+}

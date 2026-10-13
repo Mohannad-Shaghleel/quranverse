@@ -1,0 +1,802 @@
+{
+  "version": 1,
+  "privateRepositoryRequired": true,
+  "ownerApprovalRequired": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 43,
+      "sha256": "b1c7e32172c618d9a0e5e3f14b5464a7402488d82573e61f3cc74416b6b206c6"
+    },
+    {
+      "path": ".github/workflows/linux-validation.yml",
+      "bytes": 2091,
+      "sha256": "5ccaf29a87cabdf0cfeac2f33d47b8ec084c490f9ffbd174c09e9b7f57cf2864"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 111,
+      "sha256": "e32d06a12b8f285f79cbc5eaee28140193bb0c2aeee84de1f1c5ca7d23593ac8"
+    },
+    {
+      "path": "ci/playwright.config.ts",
+      "bytes": 533,
+      "sha256": "9616fc4210a46f9943f806a82581af9597f7959797f24c32908e3c1c7409bab1"
+    },
+    {
+      "path": "database/client.ts",
+      "bytes": 2385,
+      "sha256": "1dd5c43339a7e8e1fcec5563c10530f753ebd062f7875dbfd3681f2955b7281b"
+    },
+    {
+      "path": "database/discovery.ts",
+      "bytes": 7765,
+      "sha256": "2decf823de2b2da4b0003a9c742ebdaf8c9bcadbca691075c9750ce6cf064e2a"
+    },
+    {
+      "path": "database/foundation-preview.ts",
+      "bytes": 277,
+      "sha256": "8cda385148d3d10a6850e6882e086411feea71213a86036f0f41a82d57d79e9c"
+    },
+    {
+      "path": "database/reader-corpus.ts",
+      "bytes": 906,
+      "sha256": "7270e3c4fd96f2b2bec8259dfc01594826e3722a4e0f18c611d4373bf4d5caf9"
+    },
+    {
+      "path": "deploy/build-linux.sh",
+      "bytes": 747,
+      "sha256": "6854d6fa904affd136d6154adb11b4494f9027fec82f409e25aaccaed00f76a9"
+    },
+    {
+      "path": "LICENSES/TANZIL_NOTICE.txt",
+      "bytes": 1105,
+      "sha256": "8f02b1fd5b2da8eb936da22641727a2b892592c408d6faeb0b132d541bfdbea4"
+    },
+    {
+      "path": "next-env.d.ts",
+      "bytes": 288,
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+    },
+    {
+      "path": "next.config.ts",
+      "bytes": 1619,
+      "sha256": "3fc772d208eecfe91e13459573bd4dacbd8c68c204d25e42deebb959be7c0f06"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1331,
+      "sha256": "74909b19308d7d2e5a7c9f28259af495007ac07afa0824c32c9cb01b93a8f40d"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 75448,
+      "sha256": "0b366bcfe695c65e641ed1f2d5e181b06a792de4d5c7e37647237dd94b79ef65"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "bytes": 60,
+      "sha256": "f50058e0d309cdb3e7c25a1123337338641fb71e988572607d57f47209db1fd1"
+    },
+    {
+      "path": "public/artwork/emerald-courtyard.webp",
+      "bytes": 247328,
+      "sha256": "45237c06abd857fbcc989d777228753079a20ec6bb6a5353a1e6ed26d072abae"
+    },
+    {
+      "path": "public/fonts/Amiri-OFL.txt",
+      "bytes": 4389,
+      "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22"
+    },
+    {
+      "path": "public/fonts/Amiri-Regular.ttf",
+      "bytes": 612940,
+      "sha256": "2444788b85996d795f0db7e14f3f6bfc3ea1c985e391267db0269b9e40f3447d"
+    },
+    {
+      "path": "public/fonts/IBM-Plex-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    {
+      "path": "public/fonts/IBM-Plex-Sans-Arabic-Medium.woff2",
+      "bytes": 75936,
+      "sha256": "c72f6986f50ded745d06e71e508096209c52a55a6b3a81029954e33c52ba1dd2"
+    },
+    {
+      "path": "public/fonts/IBM-Plex-Sans-Arabic-Regular.woff2",
+      "bytes": 71904,
+      "sha256": "74112e1b7bf2e2c547989a4e947a60cba6cd1f9156e0065670134636e717199d"
+    },
+    {
+      "path": "public/fonts/IBM-Plex-Sans-Arabic-SemiBold.woff2",
+      "bytes": 76408,
+      "sha256": "869b2acd0a9660607a2025f0fe1c640110bf23d33417509328f07722922b8063"
+    },
+    {
+      "path": "README.md",
+      "bytes": 826,
+      "sha256": "43ec431490a35b2cdbd2606b55a6860f82b52855a565679b22a85f67971f8d8e"
+    },
+    {
+      "path": "release-input/quran.json",
+      "bytes": 1931023,
+      "sha256": "2e55595a8fa3416a16da1c96b49fc66b2fbc51210a9c9331e8bc10e3a776f33a"
+    },
+    {
+      "path": "release-input/tanzil-uthmani-v1.1.txt",
+      "bytes": 1396087,
+      "sha256": "6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f"
+    },
+    {
+      "path": "scripts/build-production-release.mjs",
+      "bytes": 8193,
+      "sha256": "ba94fd91233fbbb63ee7461e5db84921dd3548e0fac5769fb422102cb61d502b"
+    },
+    {
+      "path": "scripts/ci/measure.mjs",
+      "bytes": 3113,
+      "sha256": "095df1e07039147cb21038c94ed80ca7b2e9a9a53f861638823b5b29ef2affa4"
+    },
+    {
+      "path": "scripts/ci/seal-artifacts.mjs",
+      "bytes": 1926,
+      "sha256": "85c9635d094a58a5cb6e94360c18a37cffe3638e6f787d6b2bea4317b3e5e020"
+    },
+    {
+      "path": "scripts/ci/snapshot.test.mjs",
+      "bytes": 1171,
+      "sha256": "e7a8e0721d9f325563420329ed127c2ce85166de70ac06e175eb82db96d07b20"
+    },
+    {
+      "path": "scripts/ci/start-preview.mjs",
+      "bytes": 454,
+      "sha256": "f3dae9cb3ee3d6472390409e86f81a75f5d867640de7322c8a71e3a18594c0d8"
+    },
+    {
+      "path": "scripts/ci/verify-corpus.mjs",
+      "bytes": 1060,
+      "sha256": "aeac8f33ef1b6ef1be54df1477212509a36c3930589f0af4c699f71c2c8a2546"
+    },
+    {
+      "path": "scripts/ci/verify-source.mjs",
+      "bytes": 1165,
+      "sha256": "c189d0913120272e7973371d974432f5f6a72c3852c53c02c60b93039dcbd6c0"
+    },
+    {
+      "path": "scripts/resource-probe.mjs",
+      "bytes": 502,
+      "sha256": "2e6889bd22cbb8075e93c498168dca9f63d445defb6f0ee4c84be2e78817d8c9"
+    },
+    {
+      "path": "scripts/smoke-production-release.mjs",
+      "bytes": 3039,
+      "sha256": "ad1607b860c2453e11719753f72b5ea4a239637359288d1e311f488de0f9e437"
+    },
+    {
+      "path": "scripts/verify-production-package.mjs",
+      "bytes": 2861,
+      "sha256": "5ea73a9f08bc77ff4936b599b10b3e87e2c732d1948d0fe3ae9a43d903fe9e8d"
+    },
+    {
+      "path": "src/app/[locale]/knowledge/page.tsx",
+      "bytes": 63,
+      "sha256": "f13be149323abfb92e0c065c31fe727624bebba35d89d9f4b0e0ebac811517c9"
+    },
+    {
+      "path": "src/app/[locale]/layout.tsx",
+      "bytes": 407,
+      "sha256": "528797471d77020810e2e98b7b444fed9d0a4ee5977bb2abb2f67e40b3d618f0"
+    },
+    {
+      "path": "src/app/[locale]/opengraph-image.tsx",
+      "bytes": 714,
+      "sha256": "22ab422dbda2bffa4f7e31daefb934e01faa25ca8a9ec09d2c8febcaf2d61d62"
+    },
+    {
+      "path": "src/app/[locale]/page.tsx",
+      "bytes": 50,
+      "sha256": "3c2e4582ec1492374cdebc0c90bde0e1179a7ff20718a067ddf657fdd57ac345"
+    },
+    {
+      "path": "src/app/[locale]/sources/page.tsx",
+      "bytes": 100,
+      "sha256": "f5f85e41b157574783bc4f59f0604016424b464168416c65e5aa93429e909850"
+    },
+    {
+      "path": "src/app/[locale]/support/page.tsx",
+      "bytes": 100,
+      "sha256": "d6ffa48a170739a35a5caa9ed6f7f1fcd4945496d1ed5aee8d7269d2f8dcbb64"
+    },
+    {
+      "path": "src/app/[locale]/surah/[id]/page.tsx",
+      "bytes": 106,
+      "sha256": "63f3503edcc0d35da7308a65a748c80378702d7e18439aae8cbb475483d815e4"
+    },
+    {
+      "path": "src/app/[locale]/world/juz/[id]/page.tsx",
+      "bytes": 113,
+      "sha256": "2e5d99e0115f36f0d8934d609a0d263a48f64d4a4320a22d1cc35565c4379497"
+    },
+    {
+      "path": "src/app/[locale]/world/layout.tsx",
+      "bytes": 44,
+      "sha256": "40794710335205527db2359b04eabe00cecb804d984501d50fed46fca86eb234"
+    },
+    {
+      "path": "src/app/[locale]/world/mosque/page.tsx",
+      "bytes": 108,
+      "sha256": "c72ab19265fde87c9c1a414b0843889accd2d033d0a09587dd704f34d0d87581"
+    },
+    {
+      "path": "src/app/[locale]/world/page.tsx",
+      "bytes": 59,
+      "sha256": "7658ae1da91528d07f623b4bb9d0a947d11a129d22cc118806193ca8f25d6055"
+    },
+    {
+      "path": "src/app/[locale]/world/surah/[id]/page.tsx",
+      "bytes": 115,
+      "sha256": "8f34f590d9abe9b10c09d649e3df8b0238aaecf8cf4c2e377cbb04b5ef088b0a"
+    },
+    {
+      "path": "src/app/api/reader/corpus/route.ts",
+      "bytes": 1380,
+      "sha256": "23734bb36976b3f5aec8da8608493bd23569cce892a74e38e9b8d7bc62c0ad5c"
+    },
+    {
+      "path": "src/app/apple-icon.tsx",
+      "bytes": 693,
+      "sha256": "af66d199d59df1648c2110bca1eb3ce60064fb01a87dc1892e77240d5f5d0a2d"
+    },
+    {
+      "path": "src/app/error.tsx",
+      "bytes": 479,
+      "sha256": "8f1ead849f56ea637eb4c87148f79326cae423fb69b4d1cced4feb6522863939"
+    },
+    {
+      "path": "src/app/globals.css",
+      "bytes": 17451,
+      "sha256": "9916e130b0e8a6eeaf12919a66fb97393e2796625f8c2e996cdee3f8bd5956f8"
+    },
+    {
+      "path": "src/app/home.css",
+      "bytes": 45840,
+      "sha256": "aaab2f3fa5353421db994d55d7f19c847f15c0af6d716d04461fd5e68bcfb74f"
+    },
+    {
+      "path": "src/app/i18n.css",
+      "bytes": 3372,
+      "sha256": "38997674ea593db702e66c0173f27cd8f4fd655211e99dc2a3049756e50439e2"
+    },
+    {
+      "path": "src/app/icon.svg",
+      "bytes": 391,
+      "sha256": "390bd36cfcfa15f0879027c70debeffcd7d54773899c897199776be18b44169e"
+    },
+    {
+      "path": "src/app/knowledge/page.tsx",
+      "bytes": 766,
+      "sha256": "9655a3f667a4e028a578485399901a19d35ce17267d4d1efef073edb4f603c87"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "bytes": 1635,
+      "sha256": "5eb6267a57c4419cce1a325b5fbe9422908e88e3953945ed31fd64d11bf3d859"
+    },
+    {
+      "path": "src/app/not-found.tsx",
+      "bytes": 431,
+      "sha256": "110dadd36d0668f37fca49c7b44679662757bc0cad81597b267ff958f4ea86df"
+    },
+    {
+      "path": "src/app/opengraph-image.tsx",
+      "bytes": 926,
+      "sha256": "75d157a951efd56994a8e32864119c39d860fbc88d65bccd8e89e3fe357040ab"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "bytes": 9436,
+      "sha256": "62b306b9802a0284860592f0ac67280cb53341b2154778f5286d545aa75bbb6f"
+    },
+    {
+      "path": "src/app/robots.ts",
+      "bytes": 140,
+      "sha256": "f15869db40a9bf9a3e9f0f84a6fdd72ed385f807945ab633f603eea3697fbe26"
+    },
+    {
+      "path": "src/app/sitemap.ts",
+      "bytes": 738,
+      "sha256": "ee6f9a863bcf7e8bc46ccf80f5008e526a7b8a78f236ffe728c00eca66f2a632"
+    },
+    {
+      "path": "src/app/sources/page.tsx",
+      "bytes": 9848,
+      "sha256": "f454b9f7106cb9acd3e7837ed879baa170cac4f0bd6ef17c39f3767101f96d79"
+    },
+    {
+      "path": "src/app/sources/sources.css",
+      "bytes": 834,
+      "sha256": "cad60128009fb813f7fd821c8369afbf973711ca3f695136e1297cff50481b5e"
+    },
+    {
+      "path": "src/app/support/page.tsx",
+      "bytes": 1340,
+      "sha256": "6e7d672c11a1ae03e13d5c159050302464d85a591f6ca75d107946113a37be3e"
+    },
+    {
+      "path": "src/app/support/support.css",
+      "bytes": 3414,
+      "sha256": "257a12661b28f54aa4fe9f43b30c569554fda7bb51846621c92871e3934b1fbd"
+    },
+    {
+      "path": "src/app/surah/[id]/page.tsx",
+      "bytes": 11741,
+      "sha256": "2af344652e5bed3a9d39e7a21efbf86daae8be647218e41fbdd2334f2369de18"
+    },
+    {
+      "path": "src/app/world/juz/[id]/page.tsx",
+      "bytes": 3373,
+      "sha256": "904825aa30a73eb0c99862265af63399aeddfebd420d39ef641e6a4f8bbb0170"
+    },
+    {
+      "path": "src/app/world/layout.tsx",
+      "bytes": 354,
+      "sha256": "f320d2dc47525bd1da0b522dfda56bf55a0a3987a782e20410811a5a9b603214"
+    },
+    {
+      "path": "src/app/world/mosque/page.tsx",
+      "bytes": 1970,
+      "sha256": "de8dcf2005cf6d0d02ef5deb1e1664dc987ddc218535ce74432bcc0f6df66e46"
+    },
+    {
+      "path": "src/app/world/page.tsx",
+      "bytes": 1212,
+      "sha256": "4d30415017f6c4bfd95b5bd205e774234d9b7ef968605da462867a2b2fe10d3e"
+    },
+    {
+      "path": "src/app/world/surah/[id]/page.tsx",
+      "bytes": 3762,
+      "sha256": "2f7d9f1c2949a79c514862eeaef0dcffc1be7da052fca03ccdea9038f689dc75"
+    },
+    {
+      "path": "src/components/atlas.tsx",
+      "bytes": 3098,
+      "sha256": "3360d932b451428f9936b0225506cee150d506c670492ae7445deb5965f27f74"
+    },
+    {
+      "path": "src/components/home-hero.tsx",
+      "bytes": 4360,
+      "sha256": "bcb61f982c448c7dd2bf62609a2c84d92efa8add6be7fa3be61f0ea824674eca"
+    },
+    {
+      "path": "src/components/home-portal-scene.tsx",
+      "bytes": 8290,
+      "sha256": "c722408961f6e23635512cac88623e0f5312cb8923fd9bcf72d607fa5db3ac0d"
+    },
+    {
+      "path": "src/components/home-reveal.tsx",
+      "bytes": 1737,
+      "sha256": "4250e07e191216998b38c32abb10fca2d3846c16ba4b3007147f54a6606b5271"
+    },
+    {
+      "path": "src/components/home-world.tsx",
+      "bytes": 6473,
+      "sha256": "d1e902e0f0c9901276619d9bba2d8693c255bc6989d3cb14c9b94fb8799f445b"
+    },
+    {
+      "path": "src/components/i18n.tsx",
+      "bytes": 3383,
+      "sha256": "f915a3d5b357af7490cc336713d85698d4edb5292f975a9a647f3b89b18a94c3"
+    },
+    {
+      "path": "src/components/knowledge/knowledge-explorer.tsx",
+      "bytes": 6462,
+      "sha256": "31089d41bb62fb06ebe18d223468f92a01e81375479f8457807a163ebb39b2b0"
+    },
+    {
+      "path": "src/components/knowledge/knowledge.css",
+      "bytes": 2725,
+      "sha256": "888a74692099fcba262039fe14a196f12fb457704af276439c378403b22aeda8"
+    },
+    {
+      "path": "src/components/mushaf-reader.css",
+      "bytes": 13514,
+      "sha256": "99c937a807c9b336a5311028f8bf0f9204084eb0e11e53c4c12c6a968a94e1cd"
+    },
+    {
+      "path": "src/components/mushaf-reader.tsx",
+      "bytes": 26640,
+      "sha256": "868b5fd074f5a3437f2bc3fe57c989d34bab3282e2260d343f3a225b939a319a"
+    },
+    {
+      "path": "src/components/premium.css",
+      "bytes": 13637,
+      "sha256": "2c10c298fc925dacb17f478cfe8e51167dd5f544de6d312dcb5b65d64b28ced4"
+    },
+    {
+      "path": "src/components/reader-link.tsx",
+      "bytes": 920,
+      "sha256": "8e34babf735821c25214b301b844a721caf108ce4f576f6e1edb31aaa042bbe7"
+    },
+    {
+      "path": "src/components/reader-position.tsx",
+      "bytes": 347,
+      "sha256": "0a3595777b1fe365086bffdf0c5f5580b308e0d6c164926bcac9cb7008e10e48"
+    },
+    {
+      "path": "src/components/realm/architectural-pilot.tsx",
+      "bytes": 6868,
+      "sha256": "a20e5bd6a070cf3497b41b1ea1f8f0f4282d0c2f54f1904776394e3396955c96"
+    },
+    {
+      "path": "src/components/realm/expansion-scenery.tsx",
+      "bytes": 5772,
+      "sha256": "59de1e64d3cfc8200ae7efdab994ce4822fe14d89f83cf9b8fefa89f90bf2971"
+    },
+    {
+      "path": "src/components/realm/exploration-ux.css",
+      "bytes": 12596,
+      "sha256": "937d01b50d943a72e61f0e2b7bbb47eb7d67f9ec90ac3f636517b50e7d4aacc9"
+    },
+    {
+      "path": "src/components/realm/juz-architecture.tsx",
+      "bytes": 15388,
+      "sha256": "4df7543378ddfecaa3362cf99d8b2567c5792cf7d8c4bf3bccdbdb922ded4692"
+    },
+    {
+      "path": "src/components/realm/juz-directory.tsx",
+      "bytes": 3838,
+      "sha256": "acd79e28da019ac42b307a04b65698e77690fd5745cb196261e3d1ad75175af8"
+    },
+    {
+      "path": "src/components/realm/juz-overview.tsx",
+      "bytes": 1456,
+      "sha256": "f3b5e9176e30b924575fe3549140dce74f995e39fa32e8f08f0e1698b78f1d2b"
+    },
+    {
+      "path": "src/components/realm/prototype-scenery.tsx",
+      "bytes": 7005,
+      "sha256": "2e8f1bab6021263d6333c8561ee5d0e059c93375466f87af9640d31d670bed3f"
+    },
+    {
+      "path": "src/components/realm/realm-explorer.tsx",
+      "bytes": 31398,
+      "sha256": "cfe93c40b3424b15a20ac9ffde7eff4e5a3ff920573561ddbf5ef475de239a09"
+    },
+    {
+      "path": "src/components/realm/realm-scene.tsx",
+      "bytes": 32849,
+      "sha256": "55f4f1070f0352c015f0ad5a918aa9fdcf5efd1fcaa5a2ff2c9a33bce42a17f8"
+    },
+    {
+      "path": "src/components/realm/realm.css",
+      "bytes": 34021,
+      "sha256": "521bc7aaad4b5f7a7d072ce919be544b2f72e8d39260fa3c3af024bdaf8b6737"
+    },
+    {
+      "path": "src/components/realm/station-navigation.css",
+      "bytes": 1347,
+      "sha256": "5650d9694101c517066a13ac5926268ff81518bcc70d8b491370afb5c6027dad"
+    },
+    {
+      "path": "src/components/realm/station-navigation.tsx",
+      "bytes": 4540,
+      "sha256": "0e546014de5e1e1a75d66b1d9d91946d9cfcef4b2e61934c9d91668ce29a69a6"
+    },
+    {
+      "path": "src/components/realm/station-sheet.tsx",
+      "bytes": 2650,
+      "sha256": "10739f08f85d34120e611a4332125a305d8431de57324414f55452a006205eb7"
+    },
+    {
+      "path": "src/components/realm/use-journey-progress.ts",
+      "bytes": 1836,
+      "sha256": "3d1611587f97fd384c5ffedf432597146001f05c9ae4245712bd50cf8734a10d"
+    },
+    {
+      "path": "src/components/shell.tsx",
+      "bytes": 4950,
+      "sha256": "32d74360c88a9aafe009e8cbc8b449b140d27a5af237cb8eacf1ebcceb149feb"
+    },
+    {
+      "path": "src/components/sound-control.css",
+      "bytes": 1794,
+      "sha256": "60069e336a778e9a2fe4e6f4f1e07958dff4fe64e80ecbc2249e07594888b3a0"
+    },
+    {
+      "path": "src/components/sound-control.tsx",
+      "bytes": 5541,
+      "sha256": "dee2f1c4c74c9c4f89fc8605612d18cc2df02da4ec862025a1ed8e0ea5302c43"
+    },
+    {
+      "path": "src/components/support/disabled-checkout.tsx",
+      "bytes": 503,
+      "sha256": "9ddae6b8260742f0d575d97d057ba35924a8eb6eb3737ce5fb9f610025d4efd6"
+    },
+    {
+      "path": "src/components/world/building-navigation.tsx",
+      "bytes": 5156,
+      "sha256": "27219070ded5c509c74d916b8b9d29062c2e8cd2818c0d2885aeb53a6018670d"
+    },
+    {
+      "path": "src/components/world/discovery-card.css",
+      "bytes": 3527,
+      "sha256": "3dd647989d3cab2e00ed89ad2f0abe6aa5a4bc02505d2be915fb8563fb3ed05b"
+    },
+    {
+      "path": "src/components/world/discovery-card.tsx",
+      "bytes": 5931,
+      "sha256": "3d3799d0301bbd386f2af10773098797a2ba28719a8716c68d2239f9f6195bd4"
+    },
+    {
+      "path": "src/components/world/world-explorer.tsx",
+      "bytes": 14779,
+      "sha256": "58f06c06254dc9afa46b51bfaff5a33cabb03fe041279aaeb17675186b49c05d"
+    },
+    {
+      "path": "src/components/world/world-scene.tsx",
+      "bytes": 25102,
+      "sha256": "761eba3a775a99cecf1a8e5b219cada866ddc5da8fa2c66134c980f960b76648"
+    },
+    {
+      "path": "src/components/world/world-tour.css",
+      "bytes": 2215,
+      "sha256": "fcd59172e4da59e8c3e5202372bf53e9e5be6365f7026fe69a7b919b28b30adc"
+    },
+    {
+      "path": "src/components/world/world-tour.tsx",
+      "bytes": 4891,
+      "sha256": "359dee54dba8309ad3fa519c3b191105516658bf97eb2ae0afdd0a161aac1ead"
+    },
+    {
+      "path": "src/components/world/world.css",
+      "bytes": 25242,
+      "sha256": "71326442d14bcfd8029ffb878ef841dd615bc9a1e8e19780d851396f168eb60c"
+    },
+    {
+      "path": "src/lib/architectural-pilot.ts",
+      "bytes": 6007,
+      "sha256": "192fab712133113c27f2afdc1d5ed7a0287899630336555f87a9611f7d3d62a2"
+    },
+    {
+      "path": "src/lib/canonical-quran-hash.ts",
+      "bytes": 574,
+      "sha256": "14547c3749b0aea90747620d6b315d8227ecf326d0846ea71a00d975e5439816"
+    },
+    {
+      "path": "src/lib/discovery-types.ts",
+      "bytes": 2712,
+      "sha256": "a11422d7625392f0c26d0c7561f56aa5bd7bca2c9c44e18de13b8bcb46a9fb04"
+    },
+    {
+      "path": "src/lib/format.ts",
+      "bytes": 304,
+      "sha256": "522528a9573f04cf9bce3819f1a3f3c8ce6bb26f441fcf8f01f7999fbc34463e"
+    },
+    {
+      "path": "src/lib/i18n/core.ts",
+      "bytes": 2742,
+      "sha256": "9ba2cece0babfea5398dc74126f54c6af8274b46a2a46b2ea05ae66210a8da05"
+    },
+    {
+      "path": "src/lib/i18n/messages.ts",
+      "bytes": 64090,
+      "sha256": "116704cee64f1cfe70e3be5e365a5d208774917fe25c65ac3144e8376cd5b276"
+    },
+    {
+      "path": "src/lib/i18n/routing.ts",
+      "bytes": 1028,
+      "sha256": "a73669d4867e25e203899294af66b5283ef656a29767047d7909d3d097c38e08"
+    },
+    {
+      "path": "src/lib/i18n/server.ts",
+      "bytes": 944,
+      "sha256": "67fd9156e0e2592f8f5a721aa0694274255c6a12733f4e4a7afdd6dba8c55069"
+    },
+    {
+      "path": "src/lib/journey-catalog.ts",
+      "bytes": 1795,
+      "sha256": "32e4b0a36de2108b4ddb9c3d13ff23bacfd007e290b0dd27fe1799a942992ae2"
+    },
+    {
+      "path": "src/lib/juz-architecture.ts",
+      "bytes": 3168,
+      "sha256": "b1861d5d7d06fab25efd75aef39521923dabe2445c1fc01f8fe51edc2ec52144"
+    },
+    {
+      "path": "src/lib/juz-art-environments.ts",
+      "bytes": 7683,
+      "sha256": "ca435a5de6842d5da28c3c95b6165d3cb3ef2650159e7bd856460a0a8d910e27"
+    },
+    {
+      "path": "src/lib/juz-exploration.ts",
+      "bytes": 5282,
+      "sha256": "a04e0206ae242a79b4defb6433a890368918348b2ce69216acc796519da1bef9"
+    },
+    {
+      "path": "src/lib/juz-registry.ts",
+      "bytes": 2583,
+      "sha256": "02f99194acc135372158e0f15bd80aa67f09875721f0061074c0d24227668273"
+    },
+    {
+      "path": "src/lib/learning-progress.ts",
+      "bytes": 2087,
+      "sha256": "a9df95b7dfb1db50502e7e9e800af25272a60f50e93660923a3def82c7ddd47a"
+    },
+    {
+      "path": "src/lib/local-reader-link.ts",
+      "bytes": 763,
+      "sha256": "86ce7dbc0106b9f1448e86dbf4678c249ea8c7518934845a587b2ed6bbd5419b"
+    },
+    {
+      "path": "src/lib/local-world-prototypes.ts",
+      "bytes": 4840,
+      "sha256": "bffff07f1a5350995e8ce58fc9aeaa9474a08cfa2e90fc83f17c82a8903541ad"
+    },
+    {
+      "path": "src/lib/mushaf-pages.ts",
+      "bytes": 8588,
+      "sha256": "9d1cf70bf873fc4af463cc1d1e2ac1140aed7d04ee4c79452cbe7c59fab0d16b"
+    },
+    {
+      "path": "src/lib/muyassar.ts",
+      "bytes": 1286,
+      "sha256": "0c5de9747ca5abc79b8b6f636f3462c240da616757a15e25208815c267635f18"
+    },
+    {
+      "path": "src/lib/projected-labels.ts",
+      "bytes": 1345,
+      "sha256": "be77cc2df24584ea74823bb875ea8f228c7584de501d557cc66407ae80129229"
+    },
+    {
+      "path": "src/lib/quran-source-data.ts",
+      "bytes": 3473,
+      "sha256": "b6510414f1630c3f52f230e181bf237c7c5711bb5ffeffb732bcaca524daa521"
+    },
+    {
+      "path": "src/lib/reader-corpus.ts",
+      "bytes": 1275,
+      "sha256": "d15b412b288b7478c542b99be237e86ff6645c6af0fda9242b5597c7ea6ab2d6"
+    },
+    {
+      "path": "src/lib/reader-route.ts",
+      "bytes": 310,
+      "sha256": "b6bdabe4fb00aff6853c3b0c7616396fb9b0eaf1691d56f796337bbf010eded6"
+    },
+    {
+      "path": "src/lib/realm-geometry.ts",
+      "bytes": 5750,
+      "sha256": "f5d87e50cef74a1569799109cbd996dbe2f5ecca8b22d18e1551123bde4878cc"
+    },
+    {
+      "path": "src/lib/release-mode.ts",
+      "bytes": 647,
+      "sha256": "0594bddcf90a766564866936386d59b7d2a6ab4026fb9b23b90f18c956fbcbcd"
+    },
+    {
+      "path": "src/lib/released-snapshot-identity.ts",
+      "bytes": 285,
+      "sha256": "5590cd5d16bf6aabbedc713485265737fc70c81e14303a9771432bb9cef4e370"
+    },
+    {
+      "path": "src/lib/released-snapshot.ts",
+      "bytes": 2404,
+      "sha256": "42d145583e68aabb655ceb7dd31feb728934fc917f35deb874dded3212228440"
+    },
+    {
+      "path": "src/lib/station-navigation.ts",
+      "bytes": 647,
+      "sha256": "6aa9a046da2984961f48cd30f4667ca785a275e827c1d963a7113c5d56910ae1"
+    },
+    {
+      "path": "src/lib/surah-world-registry.ts",
+      "bytes": 3051,
+      "sha256": "02cd0969c878851956c4279084a8f3ee7db9bb085048828ac7a2a20713046969"
+    },
+    {
+      "path": "src/lib/surah-worlds.ts",
+      "bytes": 1047,
+      "sha256": "cb2d1e7466008962db805aec1e0fe99e054da7795217406f48145616258fd975"
+    },
+    {
+      "path": "src/lib/surahs.ts",
+      "bytes": 15593,
+      "sha256": "4997bbbdb509e559525a78704e7427fdafea3bdbe3c7286ad5389d7b0033aec7"
+    },
+    {
+      "path": "src/lib/ui-sound-engine.ts",
+      "bytes": 4542,
+      "sha256": "09f162adb41415b236f912ba6723edd1e206f63328b2dc3d8e46ce9f18e0c140"
+    },
+    {
+      "path": "src/lib/ui-sound.ts",
+      "bytes": 5610,
+      "sha256": "79b63c778f993945e844899ede004c13465e1aaff73ade4c5e4debd1e25fba46"
+    },
+    {
+      "path": "src/lib/visual-reflection.ts",
+      "bytes": 2829,
+      "sha256": "a64927dda80ee2422d908c16c5642c5807760ff6ad2c0e95a2c336879ba486c4"
+    },
+    {
+      "path": "src/lib/world-geometry.ts",
+      "bytes": 1330,
+      "sha256": "d4788a58e18097d9e8761af139c31238d811f3bccaf28b41fa836790b3aac977"
+    },
+    {
+      "path": "src/lib/world-navigation.ts",
+      "bytes": 2789,
+      "sha256": "d295acb29f20baf87c9e68a46ed50a3fc0cd4ca7a7430c57efcf50dd209591bb"
+    },
+    {
+      "path": "src/lib/world-tour.ts",
+      "bytes": 3942,
+      "sha256": "5021df05ae5ca32b5076cb495b0363546fe11f903472c40f7f2cb4f81ffd3d07"
+    },
+    {
+      "path": "src/lib/world.ts",
+      "bytes": 2347,
+      "sha256": "06b10ae8c494007b7106b8bb0bd0bcc918edab69aec86d6e3c80dbde5cb8ef1e"
+    },
+    {
+      "path": "src/proxy.ts",
+      "bytes": 840,
+      "sha256": "e501928136f1b62253e8100c969dbace7cae4f79004423f7819ae7d41a8d1d31"
+    },
+    {
+      "path": "tests/e2e/bilingual.spec.ts",
+      "bytes": 12864,
+      "sha256": "40007676f0a6429c0027f0600a821572945f5fb3933c64d2916e7bca7f0f0fb1"
+    },
+    {
+      "path": "tests/i18n.test.ts",
+      "bytes": 3666,
+      "sha256": "9dc31db6be293d16cdbb4dce5f166a359235c66d7e66e23342de2156ddecd6a5"
+    },
+    {
+      "path": "tests/juz-art-environments.test.ts",
+      "bytes": 3563,
+      "sha256": "98eecfb9e0bc5beeca1a945fc7740d38a6da59a9f4754e90ff941603ef3ca6ee"
+    },
+    {
+      "path": "tests/juz-exploration.test.ts",
+      "bytes": 4699,
+      "sha256": "7480f2ee6c2bc762645767232c509113b6fa5496c1e0eca17cabcb58b3387f60"
+    },
+    {
+      "path": "tests/juz-registry.test.ts",
+      "bytes": 3912,
+      "sha256": "6061806befab8004a0c97cc9b7f7da0444b16242f28103489782364e68dd20a2"
+    },
+    {
+      "path": "tests/progress.test.ts",
+      "bytes": 1508,
+      "sha256": "e6b8d1f8b4a267dfc9959b9171b7ead114499082e4d30167c4b5c996b6b527c3"
+    },
+    {
+      "path": "tests/reader-route.test.ts",
+      "bytes": 827,
+      "sha256": "1345be3aff3011c7ee231326f483ec5642fa8336056cde3a4c2334dfcbe375bf"
+    },
+    {
+      "path": "tests/station-navigation.test.ts",
+      "bytes": 1989,
+      "sha256": "275b263db35d6a87279819e9899ad53c0bc4a8f182019999a8ae53589e9f145f"
+    },
+    {
+      "path": "tests/surah-world-registry.test.ts",
+      "bytes": 2343,
+      "sha256": "3ee454d4d3dfc57d50d3572fede9aa9e6fd30f548cf033b6fd03b7a5fcfeae7f"
+    },
+    {
+      "path": "tests/world-geometry.test.ts",
+      "bytes": 2182,
+      "sha256": "bd4deb1c42ccf300596bec3dd43f08013055f97792c07f83f9ba35a5ff8e9ce1"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 913,
+      "sha256": "f8094fcb75281125acbd2506fd9aeed19ec137af6e40d468855638353772c6b0"
+    }
+  ]
+}

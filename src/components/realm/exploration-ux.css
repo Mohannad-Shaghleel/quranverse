@@ -1,0 +1,127 @@
+/* Exploration UI only. Geometry, readers, homepage and content gates stay independent. */
+.app-shell.world-layout:has(.exploration-workspace){background:#f5f1e7;display:block}
+.world-layout:has(.exploration-workspace) .sidebar{position:relative;inset:auto;width:100%;padding:10px 24px;display:flex;flex-direction:row;align-items:center;gap:24px;border-bottom:1px solid #33574b;background:#11382f;min-height:64px}
+.world-layout:has(.exploration-workspace) .brand{font-size:21px;gap:10px;white-space:nowrap}
+.world-layout:has(.exploration-workspace) .brand small,.world-layout:has(.exploration-workspace) :is(.sidebar-label,.sidebar-note,.sidebar-footer,.topbar){display:none}
+.world-layout:has(.exploration-workspace) .brand-icon{width:36px;height:36px}
+.world-layout:has(.exploration-workspace) .sidebar nav{display:flex;gap:2px;align-items:center;justify-content:center;margin:0 auto;flex:1}
+.world-layout:has(.exploration-workspace) .nav-link{font-size:12px;min-height:44px;padding:10px;margin:0;border-radius:8px;white-space:nowrap}
+.world-layout:has(.exploration-workspace) .nav-link svg,.world-layout:has(.exploration-workspace) .nav-link>span{display:none}
+.world-layout:has(.exploration-workspace) .sidebar>.sound-control{order:3;margin:0}
+.world-layout:has(.exploration-workspace) .main-shell{margin:0;width:100%}
+.world-layout:has(.exploration-workspace) main{padding:14px 20px}
+.exploration-workspace{--exploration-dock-space:94px;--exploration-muted:#b7c8bb;border-radius:16px;background:#102e2b;box-shadow:0 14px 40px #153d2c10;overflow:hidden}
+.exploration-workspace .exploration-breadcrumb{display:flex;align-items:center;gap:9px;padding:12px 20px 0;font-size:12px;color:var(--exploration-muted);min-width:0}
+.exploration-breadcrumb a{text-decoration:underline;text-underline-offset:4px;flex-shrink:0}
+.exploration-breadcrumb [aria-current]{color:#efdbad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.exploration-workspace .realm-heading{padding:10px 20px 14px;background:transparent;gap:12px;border-bottom:0;align-items:center}
+.exploration-workspace .realm-eyebrow{display:none}
+.exploration-workspace .realm-heading h1{font-size:24px;line-height:1.5;margin:0;font-weight:500}
+.exploration-workspace .realm-heading-actions{gap:6px;flex-wrap:nowrap}
+.exploration-workspace .realm-button{min-height:44px;border-radius:10px;font-size:13px;padding:9px 13px;transition:background-color 160ms,border-color 160ms;touch-action:manipulation}
+.exploration-workspace .juz-roadmap-controls{background:#173b32;border-block:1px solid #b8ab7428;padding:8px 20px;gap:18px;z-index:7}
+.exploration-workspace .juz-roadmap-controls select{min-width:106px;border-color:#b4aa6c45}
+.exploration-workspace .realm-stage{display:block;position:relative}
+.exploration-workspace .realm-viewport{height:calc(100svh - 265px);min-height:430px;max-height:900px;background:#102a29;isolation:isolate}
+.exploration-workspace:not([data-juz-architecture=hub]) .realm-viewport{height:calc(100svh - 190px)}
+.exploration-workspace[data-station-count] .realm-canvas-surface{bottom:var(--exploration-dock-space)!important}
+.exploration-workspace .exploration-hint{position:absolute;top:12px;right:16px;max-width:calc(100% - 180px);display:flex;align-items:center;gap:7px;color:#e1dec3;background:#102d29e6;border:1px solid #b7ad6a30;border-radius:30px;padding:8px 12px;margin:0;font-size:12px;line-height:1.6;z-index:4;pointer-events:none}
+.exploration-hint svg{flex-shrink:0}
+.exploration-workspace .realm-toolbar{top:12px;bottom:auto;left:14px;right:auto;padding:3px;z-index:6;border-color:#b0aa7044;background:#12372fee}
+.exploration-workspace .realm-camera-controls{gap:3px}
+.exploration-workspace .realm-camera-controls button{width:44px;height:44px;border-radius:9px}
+.exploration-workspace .realm-station-band,.exploration-workspace .realm-station-caption{display:none}
+.exploration-workspace[data-station-count] .realm-flat-map,.exploration-workspace[data-station-count] .realm-loading,.exploration-workspace .realm-viewport>.juz-overview{bottom:var(--exploration-dock-space)}
+.exploration-workspace .realm-flat-map{top:0}
+.exploration-workspace .juz-flat-interior{bottom:calc(var(--exploration-dock-space) + 8px)}
+.exploration-workspace .realm-viewport>.juz-overview{padding-top:60px}
+.exploration-workspace .exploration-destination{position:absolute;inset:auto 0 0;min-height:var(--exploration-dock-space);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:18px;background:#133a31;border-top:1px solid #c1ab7040;z-index:7}
+.exploration-destination-copy{min-width:0;display:flex;flex-direction:column;gap:4px;direction:rtl}
+.exploration-destination-copy>span{font-size:11px;color:var(--exploration-muted)}
+.exploration-destination-copy>strong{font-size:19px;font-weight:500;line-height:1.5;color:#f4e5c3}
+.exploration-destination-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.exploration-workspace .exploration-enter{background:#dcc28a;color:#133d31;border-color:#ead6a5;font-weight:500}
+.exploration-workspace .exploration-enter:hover{background:#efdaaa}
+.exploration-workspace .exploration-read{background:transparent;border-color:#a1ad8855;color:#f1dfb3}
+.exploration-workspace .realm-info{position:absolute;top:64px;left:16px;width:280px;max-height:calc(100% - 100px);overflow:auto;overscroll-behavior:contain;background:#153a31;border:1px solid #bba56955;border-radius:14px;box-shadow:0 18px 50px #001b2180;z-index:10;direction:rtl}
+.exploration-workspace .realm-knowledge{padding:22px 18px;background:transparent}
+.exploration-workspace .realm-panel-breadcrumb{display:none}
+.exploration-workspace .realm-knowledge h2{font-size:23px;margin:10px 0}
+.exploration-workspace .realm-purpose{font-size:14px;line-height:1.9;margin-bottom:18px}
+.exploration-workspace .realm-pending{padding:14px;font-size:13px;line-height:1.9}
+.exploration-workspace .realm-pending p{font-size:12px;line-height:1.9}
+.exploration-workspace .exploration-directory{border-top:1px solid #c8b47c30;background:#12342e;padding:0 20px}
+.exploration-directory>summary{display:flex;gap:8px;align-items:center;cursor:pointer;min-height:48px;font-size:13px;color:#dbc795}
+.exploration-directory>summary::after{content:'+';margin-inline-start:auto;font-size:21px}
+.exploration-directory[open]>summary::after{content:'−'}
+.exploration-directory>summary>span{background:#315245;border-radius:30px;min-width:24px;text-align:center;color:#e1dabd;font-size:11px;padding:2px 6px}
+.exploration-workspace .realm-navigation{border:0;background:transparent;padding:0 0 14px}
+.exploration-workspace .realm-navigation ol{display:flex;flex-wrap:wrap;gap:8px}
+.exploration-workspace .realm-navigation li{flex:1 1 150px}
+.exploration-workspace .realm-navigation li button{width:100%;min-height:48px;font-size:13px;border-radius:10px}
+.exploration-workspace .exploration-help,.exploration-workspace .prototype-realm-notice{margin:0;padding:0 20px;background:transparent;border:0;border-top:1px solid #c8b47c20;color:#b9c8b7}
+.exploration-help>summary,.exploration-workspace .prototype-realm-notice>summary{min-height:44px;display:flex;align-items:center;font-size:12px;cursor:pointer}
+.exploration-workspace .realm-footer{padding:0 0 16px;border:0;background:transparent}
+.exploration-workspace .realm-footer p{font-size:13px;line-height:1.9}
+.exploration-workspace .realm-footer label{font-size:13px}
+.exploration-workspace .realm-integrity{padding:12px 20px;font-size:11px;line-height:1.8;margin:0;background:transparent}
+.exploration-workspace :focus-visible{outline:3px solid #ead6a5;outline-offset:3px}
+:is(.exploration-workspace:fullscreen,.world-fullscreen-host:fullscreen .exploration-workspace) .realm-viewport{height:calc(100dvh - 170px);max-height:none}
+@media(max-width:1100px){
+ .world-layout:has(.exploration-workspace) .sidebar{gap:12px;padding:8px 16px;flex-wrap:wrap}
+ .world-layout:has(.exploration-workspace) .brand{font-size:18px}
+ .world-layout:has(.exploration-workspace) .nav-link{font-size:11px;padding:8px}
+ .world-layout:has(.exploration-workspace) .sound-toggle span{display:none}
+ .exploration-workspace .realm-heading h1{font-size:21px}
+ .exploration-workspace .realm-button{font-size:12px}
+}
+@media(max-width:760px){
+ .world-layout:has(.exploration-workspace) .sidebar{gap:6px;padding:7px 10px;min-height:58px}
+ .world-layout:has(.exploration-workspace) .brand-row{flex:1;min-width:0;gap:8px}
+ .world-layout:has(.exploration-workspace) .sidebar nav{display:none}
+ .world-layout:has(.exploration-workspace) .sidebar nav.is-open{display:grid;flex-basis:100%;grid-template-columns:1fr 1fr;order:4}
+ .world-layout:has(.exploration-workspace) .sidebar>.sound-control{order:2}
+ .world-layout:has(.exploration-workspace) main{padding:8px}
+ .exploration-workspace{--exploration-dock-space:118px;border-radius:12px}
+ .exploration-workspace .exploration-breadcrumb{padding:10px 12px 0;gap:6px;font-size:10px}
+ .exploration-workspace .realm-heading{padding:6px 12px 10px;display:block}
+ .exploration-workspace .realm-heading h1{font-size:18px;margin:0 0 8px;line-height:1.4}
+ .exploration-workspace .realm-heading-actions{gap:6px;justify-content:flex-start}
+ .exploration-workspace .realm-heading-actions .realm-button{font-size:11px;min-height:44px;padding:7px 10px}
+ .exploration-workspace .juz-roadmap-controls{padding:6px 12px;gap:12px;flex-wrap:nowrap}
+ .exploration-workspace .juz-roadmap-controls label{font-size:11px;min-width:0;flex:1}
+ .exploration-workspace .juz-roadmap-controls select{min-width:0;width:100%;max-width:none;padding:8px;font-size:12px}
+ .exploration-workspace[data-juz-architecture=hub] .realm-viewport{height:calc(100svh - 260px);min-height:380px;max-height:850px}
+ .exploration-workspace:not([data-juz-architecture=hub]) .realm-viewport{height:calc(100svh - 195px)}
+ .exploration-workspace .exploration-hint{font-size:11px;top:8px;right:10px;max-width:calc(100% - 70px);padding:6px 9px}
+ .exploration-workspace .realm-toolbar{top:64px;bottom:auto;left:8px;right:auto;flex-direction:row}
+ .exploration-workspace .realm-camera-controls{flex-direction:row}
+ .exploration-workspace .realm-camera-controls button{width:44px;height:44px}
+ .exploration-workspace .exploration-destination{padding:10px 12px;gap:8px;align-items:stretch;flex-direction:column;min-height:var(--exploration-dock-space);height:var(--exploration-dock-space)}
+ .exploration-destination-copy{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
+ .exploration-destination-copy>strong{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .exploration-destination-copy>span{font-size:10px;white-space:nowrap}
+ .exploration-destination-actions{gap:6px;display:flex;flex-shrink:1}
+ .exploration-workspace .exploration-destination-actions .realm-button{font-size:11px;padding:8px;min-height:44px;white-space:nowrap;justify-content:center}
+ .exploration-workspace .exploration-enter{flex:1}
+ .exploration-workspace .exploration-read{flex:1}
+ .exploration-workspace .exploration-details{flex:0 0 auto}
+ .exploration-workspace .exploration-directory,.exploration-workspace .exploration-help,.exploration-workspace .prototype-realm-notice{padding-inline:12px}
+ .exploration-workspace .realm-navigation li{flex:1 1 120px}
+ .exploration-workspace .realm-integrity{padding:10px 12px;font-size:10px}
+ :is(.exploration-workspace:fullscreen,.world-fullscreen-host:fullscreen .exploration-workspace) .realm-viewport{height:calc(100dvh - 155px);min-height:300px}
+ .exploration-workspace .station-sheet{max-height:78dvh;border-radius:22px 22px 0 0;padding-bottom:max(18px,env(safe-area-inset-bottom));overscroll-behavior:contain}
+}
+@media(prefers-reduced-motion:reduce){.exploration-workspace .realm-button{transition:none}}
+
+@media(max-width:360px){
+ .world-layout:has(.exploration-workspace) .brand{font-size:14px;gap:5px}
+ .world-layout:has(.exploration-workspace) .brand-icon{width:28px;height:28px}
+ .world-layout:has(.exploration-workspace) .brand-icon svg{width:21px;height:21px}
+ .world-layout:has(.exploration-workspace) .mobile-menu-button{font-size:10px;padding:6px;min-width:52px;min-height:44px}
+}
+
+.exploration-workspace[data-station-count="1"] .realm-toolbar{bottom:auto}
+.world-fullscreen-host:fullscreen{width:100%;height:100%;overflow:auto;background:#0a1f26;direction:rtl}
+.world-fullscreen-host:fullscreen>.realm-explorer{margin:0}
+.world-fullscreen-host:fullscreen>:not(.realm-explorer){display:none}

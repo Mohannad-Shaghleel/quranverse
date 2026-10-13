@@ -1,0 +1,7 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({
+ testDir:'../tests/e2e',testMatch:'bilingual.spec.ts',workers:1,retries:0,globalTimeout:600000,
+ reporter:[['list']],outputDir:'../artifacts/ci/browser-output',
+ use:{baseURL:'http://127.0.0.1:3014',headless:true,launchOptions:{args:['--use-angle=swiftshader']},video:'off',screenshot:'off',trace:'off'},
+ webServer:{command:'node scripts/ci/start-preview.mjs',cwd:process.cwd(),url:'http://127.0.0.1:3014/ar',reuseExistingServer:false,timeout:45000},
+});
