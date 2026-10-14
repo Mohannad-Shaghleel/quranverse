@@ -1,7 +1,7 @@
 import {getI18n,pageMetadata} from '@/lib/i18n/server';
 import { Atlas } from '@/components/atlas';
 import Link from '@/components/i18n';
-import { ArrowUpLeft, BookOpen, Compass, Route, ShieldCheck } from 'lucide-react';
+import { ArrowUpLeft, BookOpen, Compass, Route, ShieldCheck, Heart } from 'lucide-react';
 import { HomeWorld } from '@/components/home-world';
 import { HomeReveal } from '@/components/home-reveal';
 import { HomeHero } from '@/components/home-hero';
@@ -45,7 +45,11 @@ export default async function Home() {
     <section data-home-reveal className="home-journey" aria-labelledby="journey-title"><div className="home-journey-mark" aria-hidden="true"><Compass size={46}/><small>{t("خمس محطات")} <br/>{t("مسار واحد")}</small></div><div className="home-journey-copy"><span className="home-kicker">{t("التجربة المتاحة · رحلة محلية")}</span><h2 id="journey-title">{t("داخل عالم")} {tr(surahs[2].name)}</h2><p>{t("انتقل بين خمس محطات في بيئة هندسية رمزية. اختر محطة، تعرّف على حالة مادتها، واحفظ زيارتك اختياريًا على جهازك.")}</p><span className="home-pending-label">{t("هيكل تعليمي تجريبي · المادة قيد التوثيق")}</span><div className="home-journey-actions"><Link href="/world/surah/3">{t("ابدأ رحلة الاستكشاف")} <ArrowUpLeft size={18}/></Link><Link href={readerLink(3,1,review)}><BookOpen size={16}/> {t("واجهة قراءة السورة")}</Link></div></div></section>
     <section data-home-reveal className="home-start" aria-labelledby="start-title"><div><span className="home-kicker">{t("خطوات قليلة، مساحة أوسع")}</span><h2 id="start-title">{t("كيف تبدأ؟")}</h2></div><ol><li><span>{t("٠١")}</span><strong>{t("اختر وجهتك")}</strong><p>{t("من الأطلس أو مباني الخريطة.")}</p></li><li><span>{t("٠٢")}</span><strong>{t("افتح بطاقة المعرفة")}</strong><p>{t("بيانات السورة وحالة محتواها.")}</p></li><li><span>{t("٠٣")}</span><strong>{t("واصل بطريقتك")}</strong><p>{t("ادخل الرحلة المتاحة أو واجهة القراءة.")}</p></li></ol><Route aria-hidden="true" size={30}/></section>
     <Atlas readerLinks={readerLinks}/>
-    <section data-home-reveal className="home-source-note"><ShieldCheck size={26}/><div><h2>{t("المصدر قبل المعلومة.")}</h2><p>{t("نصوص القرآن والتفسير لم تُنشر بعد. تبقى المادة غير المعتمدة محجوبة حتى توثيق المصدر والمراجعة البشرية.")}</p></div><Link href="/sources">{t("المصادر ومنهجية التحقق")} <ArrowUpLeft size={17}/></Link></section>
-    <p className="home-motion-credit">{t("حركات بتكييف من Skiper UI المجاني:")} <a href="https://skiper-ui.com/v1/skiper31" target="_blank" rel="noreferrer">Text Scroll Animation</a> · <a href="https://skiper-ui.com/v1/skiper40" target="_blank" rel="noreferrer">CssLink</a> · <a href="https://skiper-ui.com/v1/skiper61" target="_blank" rel="noreferrer">SimpleMouseFollow</a></p>
+    <section data-home-reveal className="home-source-note"><ShieldCheck size={26}/><div><h2>{t("المصدر قبل المعلومة.")}</h2><p>{t("نعتمد على نص قرآني موثّق ومراجعة دقيقة للمصادر. التفسير الميسّر متاح حاليًا في المعاينة المحلية، ويجري استكمال متطلبات توثيق نسخته قبل إتاحته كاملًا في الإصدار العام.")}</p></div><Link href="/sources">{t("المصادر ومنهجية التحقق")} <ArrowUpLeft size={17}/></Link></section>
+    <section data-home-reveal className="home-support" aria-labelledby="home-support-title">
+      <div><span className="home-kicker">{locale==='ar'?'عطاء اختياري · أثر مستمر':'Voluntary support · Lasting impact'}</span><h2 id="home-support-title">{locale==='ar'?'ساهم في استمرار QuranVerse':'Help QuranVerse Grow'}</h2><p>{locale==='ar'?'مساهمتك الاختيارية تساعدنا على تطوير تجربة قراءة القرآن والتدبر، وإبقائها متاحة مجانًا للجميع.':'Your voluntary support helps us improve QuranVerse and keep the reading experience free for everyone.'}</p></div>
+      <Link className="home-support-action support-motion" href="/support"><span className="support-shimmer" aria-hidden="true"/>{locale==='ar'?'ادعم المشروع':'Support QuranVerse'} <Heart className="support-heart" size={18} aria-hidden="true"/></Link>
+    </section>
+    <footer className="home-ui-attribution"><a href="https://skiper-ui.com" target="_blank" rel="noopener noreferrer" aria-label={locale==='ar'?'إسناد الواجهة: Skiper UI':'UI attribution: Skiper UI'} dir="ltr">Skiper UI</a></footer>
   </HomeReveal>;
 }

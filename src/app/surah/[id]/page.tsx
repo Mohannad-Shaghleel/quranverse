@@ -49,7 +49,7 @@ export default async function SurahPage({params,searchParams}:Props){
     const visiblePages=[mushafPageForId(page),mushafPageForId(page+1)].filter(Boolean);
     const keys=new Set(visiblePages.flatMap(p=>p!.ranges.flatMap(r=>Array.from({length:r.toAyah-r.fromAyah+1},(_,i)=>r.surahId+':'+(r.fromAyah+i)))));
     const verses=corpus.verses.filter(v=>keys.has(v.surah_number+':'+v.ayah_number));
-    return <MushafReader verses={verses} initialSurah={s.id} initialAyah={ayah} initialPage={initialPage} source={corpus.source} copyright={corpus.copyright} lazyEndpoint={preview?'/api/reader/corpus?review=1':'/api/reader/corpus'} corpusHash={corpus.hash} published={!preview} tafsirEnabled={preview}/>;
+    return <MushafReader verses={verses} initialSurah={s.id} initialAyah={ayah} initialPage={initialPage} source={corpus.source} copyright={corpus.copyright} lazyEndpoint={preview?'/api/reader/corpus?review=1':'/api/reader/corpus'} corpusHash={corpus.hash} published={!preview} tafsirEnabled={true} tafsirMode={preview?'quranenc-preview':'external'}/>;
   }
   const sources=getSources().filter(source=>source.kind==='tafsir');
   const selected=sources.find(source=>String(source.id)===query.source)??sources[0];

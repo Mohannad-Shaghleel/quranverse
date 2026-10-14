@@ -48,7 +48,7 @@
 .home-revealed{animation-duration:600ms;animation-timing-function:cubic-bezier(.16,.8,.3,1);animation-fill-mode:backwards}
 .home-start li.home-revealed,.home-experience .surah-card.home-revealed{animation:home-card-arrive 520ms cubic-bezier(.16,.8,.3,1) var(--home-reveal-delay,0ms) backwards}
 @keyframes home-card-arrive{from{opacity:.6;transform:translateY(14px)}to{opacity:1;transform:none}}
-.home-motion-credit{font-size:10px;color:#61745f;margin:0 5vw 24px;text-align:end;line-height:1.9}.home-motion-credit a{text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+
 @media(prefers-reduced-motion:reduce){.home-experience *,.home-experience *::before,.home-experience *::after,.home-layout .nav-link,.home-layout .nav-link::before{animation:none!important;transition:none!important}.home-experience .surah-card:is(:hover,:focus-visible,:active),.home-start li:hover,.home-primary::before{transform:none!important}.home-ambient i{transform:none;opacity:.65}}
 
 /* Free Skiper UI #61 SimpleMouseFollow, adapted to a contained gold light.
@@ -99,7 +99,7 @@
 .premium-layout .home-start{padding:0 6vw 50px}.premium-layout .home-start li{background:transparent;border-color:#d9c39a}
 .premium-layout .atlas-section{background:#f0e9d9;border-block:1px solid #dfd0ae;padding:55px 6vw}
 .premium-layout .surah-card{background:#fffaf0;border-color:#e1d2b2;border-radius:12px}
-.premium-layout .home-source-note{margin:45px 6vw}.premium-layout .home-motion-credit{margin:0 6vw 28px;color:#766540}
+.premium-layout .home-source-note{margin:45px 6vw}
 /* Skiper #31 CharacterV1 adapted at whole-line level: scroll progress -> perspective
    and translation. Native view timeline avoids Lenis/RAF; unsupported browsers stay readable.
    Free attribution: https://skiper-ui.com/v1/skiper31, @gurvinder-singh02. */
@@ -327,3 +327,17 @@ html:has(.home-layout){scroll-padding-top:112px}
 @media(prefers-reduced-motion:reduce){
   .app-shell.home-layout #primary-navigation .nav-link,.app-shell.home-layout #primary-navigation .nav-link svg{transition:none!important;transform:none!important}
 }
+
+/* A quiet, optional invitation near the end of the homepage. */
+.home-support{display:flex;align-items:center;justify-content:space-between;gap:28px;margin:40px 6vw 24px;padding:clamp(24px,4vw,40px);border:1px solid #d8c6a7;border-radius:24px;background:#efe8d8;color:#123f35}
+.home-support>div{max-width:700px;min-width:0}.home-support h2{font-family:'QV Amiri',Georgia,serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1.6;margin:12px 0}.home-support p{color:#52685e;font-size:14px;line-height:2;margin:0}
+.home-support-action{display:inline-flex;gap:16px;align-items:center;justify-content:center;min-height:48px;padding:14px 22px;flex-shrink:0;border:1px solid #ba934e;border-radius:12px;background:#e8c987;color:#123f35;font-weight:600;text-decoration:none;transition:transform 180ms ease,box-shadow 180ms ease}
+.home-support-action:focus-visible{outline:3px solid #84652b;outline-offset:4px}.home-support-action:hover{transform:translateY(-2px);box-shadow:0 6px 16px #123f3512}.home-support-action:active{transform:scale(.98)}
+@media(max-width:760px){.home-support{flex-direction:column;align-items:stretch;gap:22px;margin:28px 20px}.home-support-action{width:100%}}
+@media(prefers-reduced-motion:reduce){.home-support-action{transition:none;transform:none}}
+
+.home-ui-attribution{margin:0 5vw 8px;text-align:end;font-size:10px;line-height:1.9;color:#766540}.home-ui-attribution a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}.home-ui-attribution a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:3px}
+
+@media(max-width:760px){.home-source-note>div{flex:1 1 calc(100% - 40px);min-width:0}.home-source-note>a{margin:0;margin-inline-start:40px}}
+
+@media(min-width:761px) and (max-width:900px){.app-shell.home-layout #primary-navigation .nav-link{padding-inline:8px}}

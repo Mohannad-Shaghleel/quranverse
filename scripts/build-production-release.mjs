@@ -57,6 +57,21 @@ for(const entry of fs.readdirSync(store,{withFileTypes:true}))if(entry.isDirecto
 for(const [name,{file}] of packages)copyTree(file,path.join(payload,'node_modules',name),a=>!a.endsWith('.map'));
 copyTree(path.join(workspace,'.next/static'),path.join(payload,'.next/static'),a=>!a.endsWith('.map'));
 copyTree(path.join(workspace,'public'),path.join(payload,'public'));
+// Standalone runs from __dirname. Do not distribute build-host usernames/paths.
+const portableConfig=config=>{
+ config.outputFileTracingRoot='.';
+ if(config.repoRoot)config.repoRoot='.';
+ if(config.turbopack?.root)config.turbopack.root='.';
+ return config;
+};
+const requiredFiles=path.join(payload,'.next/required-server-files.json');
+const required=JSON.parse(fs.readFileSync(requiredFiles,'utf8'));
+required.appDir='.';required.relativeAppDir='';portableConfig(required.config);
+fs.writeFileSync(requiredFiles,JSON.stringify(required));
+const startupFile=path.join(payload,'server.js'),startup=fs.readFileSync(startupFile,'utf8');
+const configLine=/^const nextConfig = (\{[^\n]*\});?$/m;
+const embedded=configLine.exec(startup);if(!embedded)throw Error('UNRECOGNIZED_STANDALONE_CONFIG');
+fs.writeFileSync(startupFile,startup.replace(configLine,'const nextConfig = '+JSON.stringify(portableConfig(JSON.parse(embedded[1])))));
 // Rebuild only the independently verified existing release; no private approvals in CI.
 const snapshot=fs.readFileSync('release-input/quran.json');verifyReleasedSnapshot(snapshot,fs.readFileSync('release-input/tanzil-uthmani-v1.1.txt'));
 fs.mkdirSync(path.join(payload,'release-content'));fs.writeFileSync(path.join(payload,'release-content/quran.json'),snapshot);

@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { SoundControl } from './sound-control';
 import './premium.css';
 import { playUiSound } from '@/lib/ui-sound';
-import { BookOpen, Grid2X2, ShieldCheck, ArrowUpLeft, MoonStar, Orbit } from 'lucide-react';
+import { BookOpen, Grid2X2, ShieldCheck, ArrowUpLeft, MoonStar, Orbit, Heart } from 'lucide-react';
 
 export function Shell({ children,readerHref='/surah/1' }: { children: React.ReactNode; readerHref?:string }) {
  const {t,tr,n,locale,dir,href}=useI18n();
@@ -14,13 +14,22 @@ export function Shell({ children,readerHref='/surah/1' }: { children: React.Reac
   const path = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const shell = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const host = shell.current;
+    if (!host) return;
+    const visibility = () => { host.dataset.supportMotionPaused = String(document.hidden); };
+    visibility();
+    document.addEventListener('visibilitychange', visibility);
+    return () => document.removeEventListener('visibilitychange', visibility);
+  }, []);
   useEffect(() => {
     if (!menuOpen) return;
     const close = (event: KeyboardEvent) => { if (event.key === 'Escape') { setMenuOpen(false); menuButton.current?.focus(); } };
     document.addEventListener('keydown', close);
     return () => document.removeEventListener('keydown', close);
   }, [menuOpen]);
-  return <div onClickCapture={event => {
+  return <div ref={shell} onClickCapture={event => {
     const target = event.target instanceof Element ? event.target : null;
     if (!target || target.closest('[data-ui-sound="handled"]')) return;
     const control = target.closest('button,a');
@@ -41,6 +50,7 @@ export function Shell({ children,readerHref='/surah/1' }: { children: React.Reac
         <Link className="nav-link" href="/#atlas"><Grid2X2 size={19} /> {t("أطلس السور")} <span>{t("١١٤")}</span></Link>
         <Link className={`nav-link${path.startsWith('/surah/') ? ' active' : ''}`} aria-current={path.startsWith('/surah/') ? 'page' : undefined} href={readerHref}><BookOpen size={19} /> {t("القرآن الكريم")}</Link>
         <Link className={`nav-link${path === '/sources' ? ' active' : ''}`} aria-current={path === '/sources' ? 'page' : undefined} href="/sources"><ShieldCheck size={19} /> {t("المصادر والتحقق")}</Link>
+        <Link className={`nav-link support-nav support-motion${path === '/support' ? ' active' : ''}`} aria-current={path === '/support' ? 'page' : undefined} href="/support"><span className="support-shimmer" aria-hidden="true"/><Heart className="support-heart" size={17} aria-hidden="true"/> {locale==='ar'?'ادعم المشروع':'Support Us'}</Link>
       </nav>
       <div className="sidebar-note"><MoonStar size={24}/><h3>{t("معرفة تبدأ بالأمانة")}</h3><p>{t("كل نصّ يمر بالمراجعة والتوثيق قبل أن يصل إليك.")}</p><Link href="/sources">{t("منهجية التحقق")} <ArrowUpLeft size={16}/></Link></div>
       <div className="sidebar-footer"><span className="status-dot"/> {t("نسخة أولية محلية")} <small>QuranVerse · 2026</small></div>

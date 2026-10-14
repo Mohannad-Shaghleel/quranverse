@@ -108,3 +108,24 @@
 .app-shell .sidebar .brand-icon{border:0;border-radius:0;background:transparent;color:inherit}
 .app-shell .sidebar .brand-icon>svg{width:40px;height:40px}
 
+
+/* Optional support uses the existing header/menu; no floating payment control. */
+#primary-navigation .nav-link.support-nav,.app-shell.home-layout #primary-navigation .nav-link.support-nav{background:#e8c987;color:#123f35;border:1px solid #ba934e;border-radius:12px;min-height:44px;white-space:nowrap;padding:10px 14px;text-decoration:none;justify-content:center}
+#primary-navigation .nav-link.support-nav:is(:hover,:focus-visible),.app-shell.home-layout #primary-navigation .nav-link.support-nav:is(:hover,:focus-visible){background:#efdaa8;color:#123f35}
+#primary-navigation .nav-link.support-nav[aria-current=page]{box-shadow:inset 0 0 0 1px #123f35}
+#primary-navigation .nav-link.support-nav:focus-visible{outline:3px solid #84652b;outline-offset:3px}
+
+/* Optional support only. Shadows are static; animate their layer opacity, not blur. */
+.app-shell .support-motion{position:relative;isolation:isolate;transform:none!important}
+.app-shell .support-motion::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-2;box-shadow:0 0 17px 2px #d6b57680;opacity:.16;animation:support-breathe 8s ease-in-out infinite}
+.app-shell .support-shimmer{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:-1;direction:ltr;contain:paint}
+.app-shell .support-motion .support-shimmer{transform:none;transition:none}
+.app-shell #primary-navigation .support-nav :is(.support-heart,.support-shimmer){display:block}
+.app-shell .support-shimmer::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#fff5d34d 44%,#fff9e6a6 50%,#f3d79640 56%,transparent 75%);transform:translateX(-130%);opacity:0;animation:support-shimmer 8s ease-in-out infinite;will-change:transform,opacity}
+.app-shell .support-motion .support-heart{transform-origin:center;animation:support-heartbeat 8s ease-in-out infinite}
+.app-shell .support-motion:is(:hover,:focus-visible){box-shadow:0 3px 18px #d6b57666}
+.app-shell[data-support-motion-paused=true] .support-motion::after,.app-shell[data-support-motion-paused=true] .support-shimmer::before,.app-shell[data-support-motion-paused=true] .support-heart{animation-play-state:paused}
+@keyframes support-shimmer{0%,74%{transform:translateX(-130%);opacity:0}76%{opacity:.65}88%{transform:translateX(130%);opacity:0}100%{transform:translateX(130%);opacity:0}}
+@keyframes support-breathe{0%,100%{opacity:.16}50%{opacity:.45}}
+@keyframes support-heartbeat{0%,86%,94%,100%{transform:scale(1)}89%{transform:scale(1.1)}92%{transform:scale(1.04)}}
+@media(prefers-reduced-motion:reduce){.app-shell .support-motion::after{animation:none;opacity:.16}.app-shell .support-shimmer{display:none}.app-shell .support-motion .support-heart{animation:none;transform:none}}

@@ -45,8 +45,8 @@
     },
     {
       "path": "deploy/build-linux.sh",
-      "bytes": 747,
-      "sha256": "6854d6fa904affd136d6154adb11b4494f9027fec82f409e25aaccaed00f76a9"
+      "bytes": 777,
+      "sha256": "4fa1e68dbe0140705502a6f6526673815d08de47f160c5535afd9b03b32dd8ff"
     },
     {
       "path": "LICENSES/TANZIL_NOTICE.txt",
@@ -130,8 +130,8 @@
     },
     {
       "path": "scripts/build-production-release.mjs",
-      "bytes": 8193,
-      "sha256": "ba94fd91233fbbb63ee7461e5db84921dd3548e0fac5769fb422102cb61d502b"
+      "bytes": 9121,
+      "sha256": "f2307c609bfe9216b636f32886b5bc21fec75cc6f952c13d4f725c30bfff8e4d"
     },
     {
       "path": "scripts/ci/measure.mjs",
@@ -170,8 +170,8 @@
     },
     {
       "path": "scripts/smoke-production-release.mjs",
-      "bytes": 3039,
-      "sha256": "ad1607b860c2453e11719753f72b5ea4a239637359288d1e311f488de0f9e437"
+      "bytes": 3112,
+      "sha256": "e2c3f7cf10495d998a81ea1a0c8071f9ec1c26e34896a8d10abb856a7fce8b71"
     },
     {
       "path": "scripts/verify-production-package.mjs",
@@ -260,8 +260,8 @@
     },
     {
       "path": "src/app/home.css",
-      "bytes": 45840,
-      "sha256": "aaab2f3fa5353421db994d55d7f19c847f15c0af6d716d04461fd5e68bcfb74f"
+      "bytes": 47425,
+      "sha256": "0bf140f7f6c9fc15ba88651e00d9162180817a12d6dbde2f7a807fe383d7dbe0"
     },
     {
       "path": "src/app/i18n.css",
@@ -295,8 +295,8 @@
     },
     {
       "path": "src/app/page.tsx",
-      "bytes": 9436,
-      "sha256": "62b306b9802a0284860592f0ac67280cb53341b2154778f5286d545aa75bbb6f"
+      "bytes": 10348,
+      "sha256": "ffd8ad70b66b7e9fcb6af923abdb54cc2163f5522a11baaeb5c27ef0022632fd"
     },
     {
       "path": "src/app/robots.ts",
@@ -320,18 +320,18 @@
     },
     {
       "path": "src/app/support/page.tsx",
-      "bytes": 1340,
-      "sha256": "6e7d672c11a1ae03e13d5c159050302464d85a591f6ca75d107946113a37be3e"
+      "bytes": 1247,
+      "sha256": "f42478487cf81f7ca417b3df84ad881c1e0ccdf69197d1c57d15ea531ed9d55b"
     },
     {
       "path": "src/app/support/support.css",
-      "bytes": 3414,
-      "sha256": "257a12661b28f54aa4fe9f43b30c569554fda7bb51846621c92871e3934b1fbd"
+      "bytes": 4167,
+      "sha256": "b4f8e7a7fe9c58f1b90e69002b14bb07dde5822349283f007013304ab4ce2d5a"
     },
     {
       "path": "src/app/surah/[id]/page.tsx",
-      "bytes": 11741,
-      "sha256": "2af344652e5bed3a9d39e7a21efbf86daae8be647218e41fbdd2334f2369de18"
+      "bytes": 11789,
+      "sha256": "a5e3c55adcdda10478db962c77d6aa3a122de4cd9efeee4333cf123caa4c3d77"
     },
     {
       "path": "src/app/world/juz/[id]/page.tsx",
@@ -400,18 +400,18 @@
     },
     {
       "path": "src/components/mushaf-reader.css",
-      "bytes": 13514,
-      "sha256": "99c937a807c9b336a5311028f8bf0f9204084eb0e11e53c4c12c6a968a94e1cd"
+      "bytes": 17215,
+      "sha256": "87f498fc83daa6baac081cb2d18c94c19e1db1dc15d7e081be082da6e4641b00"
     },
     {
       "path": "src/components/mushaf-reader.tsx",
-      "bytes": 26640,
-      "sha256": "868b5fd074f5a3437f2bc3fe57c989d34bab3282e2260d343f3a225b939a319a"
+      "bytes": 32911,
+      "sha256": "36cbb7a7147acb8421741c38c2cab6088aaf2e48c9f84dddbd2db0b6d108aa29"
     },
     {
       "path": "src/components/premium.css",
-      "bytes": 13637,
-      "sha256": "2c10c298fc925dacb17f478cfe8e51167dd5f544de6d312dcb5b65d64b28ced4"
+      "bytes": 16417,
+      "sha256": "405eb79b421c87250ffd6ef06661b7a5c5e8a59a386774f3e08c1f5d5afc8937"
     },
     {
       "path": "src/components/reader-link.tsx",
@@ -495,8 +495,8 @@
     },
     {
       "path": "src/components/shell.tsx",
-      "bytes": 4950,
-      "sha256": "32d74360c88a9aafe009e8cbc8b449b140d27a5af237cb8eacf1ebcceb149feb"
+      "bytes": 5719,
+      "sha256": "5888102e2ce504c900b8d81adbe869d85d829fb7ec06097c3a84573870085bb5"
     },
     {
       "path": "src/components/sound-control.css",
@@ -510,8 +510,13 @@
     },
     {
       "path": "src/components/support/disabled-checkout.tsx",
-      "bytes": 503,
-      "sha256": "9ddae6b8260742f0d575d97d057ba35924a8eb6eb3737ce5fb9f610025d4efd6"
+      "bytes": 292,
+      "sha256": "68d5aadf642bca7a6fb1f96bfec5968024289814e1271db9dda7a8439d9ff19b"
+    },
+    {
+      "path": "src/components/support/kofi-support-card.tsx",
+      "bytes": 1643,
+      "sha256": "3b141dd43b442cfef1ba2414acf3df998cb4e80dd04188fda129d0bd5049baae"
     },
     {
       "path": "src/components/world/building-navigation.tsx",
@@ -580,8 +585,8 @@
     },
     {
       "path": "src/lib/i18n/messages.ts",
-      "bytes": 64090,
-      "sha256": "116704cee64f1cfe70e3be5e365a5d208774917fe25c65ac3144e8376cd5b276"
+      "bytes": 64638,
+      "sha256": "2a9793aea5610548e0697cf3c5098d00ea81b0312b68eabbcb09f59803ad7e6d"
     },
     {
       "path": "src/lib/i18n/routing.ts",
@@ -619,6 +624,11 @@
       "sha256": "02f99194acc135372158e0f15bd80aa67f09875721f0061074c0d24227668273"
     },
     {
+      "path": "src/lib/kofi-support.ts",
+      "bytes": 2868,
+      "sha256": "cf904726c0bab5d48cf08ca24a037a19e0bf39c051996b915e1479327f9035fb"
+    },
+    {
       "path": "src/lib/learning-progress.ts",
       "bytes": 2087,
       "sha256": "a9df95b7dfb1db50502e7e9e800af25272a60f50e93660923a3def82c7ddd47a"
@@ -652,6 +662,11 @@
       "path": "src/lib/quran-source-data.ts",
       "bytes": 3473,
       "sha256": "b6510414f1630c3f52f230e181bf237c7c5711bb5ffeffb732bcaca524daa521"
+    },
+    {
+      "path": "src/lib/quranenc-muyassar.ts",
+      "bytes": 1528,
+      "sha256": "e81c60d93677fabbd6aebe7a8d0c9669199d0ca4794ebfcf35c1e35d6b052558"
     },
     {
       "path": "src/lib/reader-corpus.ts",
@@ -745,8 +760,8 @@
     },
     {
       "path": "tests/e2e/bilingual.spec.ts",
-      "bytes": 12864,
-      "sha256": "40007676f0a6429c0027f0600a821572945f5fb3933c64d2916e7bca7f0f0fb1"
+      "bytes": 17177,
+      "sha256": "e20f3b2087fda379a365419ae5415f38b427f24586f5d833e6525b400ef30296"
     },
     {
       "path": "tests/i18n.test.ts",
@@ -767,6 +782,11 @@
       "path": "tests/juz-registry.test.ts",
       "bytes": 3912,
       "sha256": "6061806befab8004a0c97cc9b7f7da0444b16242f28103489782364e68dd20a2"
+    },
+    {
+      "path": "tests/kofi-production.test.ts",
+      "bytes": 1017,
+      "sha256": "e189c6301d662c8bf2beae7e5515fa06bfe98187a1b84e31a5837ab295fe3400"
     },
     {
       "path": "tests/progress.test.ts",
