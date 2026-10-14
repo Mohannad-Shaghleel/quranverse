@@ -635,5 +635,15 @@ export const en={
   "عد إلى الخريطة متى شئت":"Return to the map anytime",
   "استخدم «العودة إلى الخريطة» داخل الرحلة للرجوع إلى عالم السور. وفي بطاقة السورة يعيد زر العودة عرض الخريطة العام.":"Use Back to the map inside a journey to return to the Surah world. The card's back button restores the overview.",
   "أنهِ الشرح وابدأ الاستكشاف، أو أعد الجولة من المساعدة في أي وقت.":"Finish the guide and explore, or restart the tour from Help anytime."
+  ,"التفسير الميسّر · QuranEnc":"Tafsir Al-Muyassar · QuranEnc"
+  ,"تضم المعاينة المحلية ٦٢٣٦ تفسيرًا من خدمة QuranEnc، بالمفتاح arabic_moyassar، دون تغيير النصوص أو الحواشي. ينسب فهرس المصدر التفسير إلى مجمع الملك فهد.":"The local preview contains 6,236 Tafsir entries from the QuranEnc API under arabic_moyassar, with unchanged text and footnotes. Its catalog attributes the Tafsir to the King Fahd Quran Printing Complex."
+  ,"التفسير الكامل متاح داخل درج القارئ في المعاينة المحلية فقط؛ الإصدار العام يتيح رابط المصدر لكل آية حتى استكمال توثيق حقوق النسخة المحددة.":"Full Tafsir is available in the local reader drawer only. The public release provides an official source link for each Ayah while rights documentation for the exact snapshot is finalized."
+  ,"المصدر والإصدار وشروط النسخة":"Source, edition and snapshot terms"
+  ,"لقطة QuranEnc API بتاريخ 2026-10-14؛ تاريخ اللقطة ليس رقم إصدار. يعرض الفهرس V1.0.0 بتاريخ 2017-02-15، ولم يثبت أنه إصدار لقطة API المستخدمة.":"QuranEnc API snapshot dated 2026-10-14; the snapshot date is not an edition number. The catalog lists V1.0.0 dated 2017-02-15, which has not been established as the edition of this API snapshot."
+  ,"توثيق خدمة المصدر":"Source API documentation"
+  ,"الفهرس وشروط إعادة النشر":"Catalog and republication terms"
+  ,"مصدر خريطة الصفحات":"Mushaf page map source"
+  ,"واجهة قراءة واضحة، وتنقّل مباشر بين السور والآيات، مع نص القرآن من Tanzil.":"A clear reading interface with direct Surah and Ayah navigation and the Quran text from Tanzil."
+  ,"نص القرآن موثّق؛ التفسير الكامل في المعاينة المحلية.":"The Quran text is verified; full Tafsir is available in the local preview."
 } as const;
 export type MessageKey=keyof typeof en;

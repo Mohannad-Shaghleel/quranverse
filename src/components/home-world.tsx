@@ -75,7 +75,7 @@ export function HomeWorld({ readerLinks }: { readerLinks?: Record<number, string
     <div className="home-surah-preview" id="home-surah-preview" data-testid="home-surah-preview" aria-live="polite" aria-atomic="true">
       <div className="home-preview-content" key={selectedId}>
       <div className="home-preview-heading"><span className="home-preview-order">{String(surah.id).padStart(2, '0')}</span><div><span>{t("وجهتك المختارة")}</span><h2>{tr(destination.displayName)}</h2></div><span className="home-preview-count">{n(surah.verses)} {locale==='en'?t("الآيات"):t("آية")}</span></div>
-      <p>{t("نص الآيات والتفسير قيد الاستيراد والتحقق.")}</p>
+      <p>{t("نص القرآن موثّق؛ التفسير الكامل في المعاينة المحلية.")}</p>
       <div className="home-preview-actions"><Link href={readerLinks?.[selectedId] ?? destination.href}><BookOpen size={15}/> {t("اقرأ سورة")} {tr(destination.displayName)}</Link>{realm?.href ? <Link className="home-preview-realm" href={realm.href}>{tr(realm.label)}<ArrowUpLeft size={16}/></Link> : <span className="home-world-pending">{t("العالم التفاعلي قيد التطوير")}</span>}</div>
       </div>
     </div>

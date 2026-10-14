@@ -6,6 +6,7 @@ export function proxy(request:NextRequest){
  const requestHeaders=new Headers(request.headers);
  // Discard caller-supplied locale/context; only the URL chooses interface language.
  requestHeaders.set('x-qv-locale',locale);requestHeaders.set('x-qv-pathname',url.pathname);
+ requestHeaders.set('x-qv-search',url.search);
  // Native locale routes contain PUBLIC pages only. Never rewrite a locale URL
  // into an unprefixed private/API route. The locale layout checks availability.
  return NextResponse.next({request:{headers:requestHeaders}});

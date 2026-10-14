@@ -20,8 +20,8 @@
     },
     {
       "path": "ci/playwright.config.ts",
-      "bytes": 533,
-      "sha256": "9616fc4210a46f9943f806a82581af9597f7959797f24c32908e3c1c7409bab1"
+      "bytes": 543,
+      "sha256": "091ae3f3ceb6ddc5fe66e9b6088a94343efc6623d1a4c18a11aaa1d8029655f5"
     },
     {
       "path": "database/client.ts",
@@ -45,8 +45,8 @@
     },
     {
       "path": "deploy/build-linux.sh",
-      "bytes": 777,
-      "sha256": "4fa1e68dbe0140705502a6f6526673815d08de47f160c5535afd9b03b32dd8ff"
+      "bytes": 818,
+      "sha256": "b7c3feeebd2bf7e2beb76565c605d60b862c5e590a8123d9ae9efb2b938cb368"
     },
     {
       "path": "LICENSES/TANZIL_NOTICE.txt",
@@ -60,8 +60,8 @@
     },
     {
       "path": "next.config.ts",
-      "bytes": 1619,
-      "sha256": "3fc772d208eecfe91e13459573bd4dacbd8c68c204d25e42deebb959be7c0f06"
+      "bytes": 2154,
+      "sha256": "3d69dd3b63a39650aee4d0e3a6b400d3f4aafc907c8fb351a986ca35c6b96b14"
     },
     {
       "path": "package.json",
@@ -280,8 +280,8 @@
     },
     {
       "path": "src/app/layout.tsx",
-      "bytes": 1635,
-      "sha256": "5eb6267a57c4419cce1a325b5fbe9422908e88e3953945ed31fd64d11bf3d859"
+      "bytes": 1594,
+      "sha256": "01f9adcfff154346f0eb7e4e6c142907dd39d0fe590161957710b397aadd2e94"
     },
     {
       "path": "src/app/not-found.tsx",
@@ -295,23 +295,23 @@
     },
     {
       "path": "src/app/page.tsx",
-      "bytes": 10348,
-      "sha256": "ffd8ad70b66b7e9fcb6af923abdb54cc2163f5522a11baaeb5c27ef0022632fd"
+      "bytes": 10343,
+      "sha256": "848c1230b1dc35e2f45221a45fde69a6dab1c2fdcbe3109e2eac0fae26c1af22"
     },
     {
       "path": "src/app/robots.ts",
-      "bytes": 140,
-      "sha256": "f15869db40a9bf9a3e9f0f84a6fdd72ed385f807945ab633f603eea3697fbe26"
+      "bytes": 195,
+      "sha256": "25db8bb928ec16e307de5b8dc8a1e80d477d8d232f1b132d749db9aef298de73"
     },
     {
       "path": "src/app/sitemap.ts",
-      "bytes": 738,
-      "sha256": "ee6f9a863bcf7e8bc46ccf80f5008e526a7b8a78f236ffe728c00eca66f2a632"
+      "bytes": 286,
+      "sha256": "d6a6041796e79b8ca14d1b4a1c03305434ef6dc3ddbc8fcac5faf0dede8f90be"
     },
     {
       "path": "src/app/sources/page.tsx",
-      "bytes": 9848,
-      "sha256": "f454b9f7106cb9acd3e7837ed879baa170cac4f0bd6ef17c39f3767101f96d79"
+      "bytes": 10458,
+      "sha256": "2d581c8f052efb4058c051591b795781a7c7c5af90b15760d1cb11d252e07702"
     },
     {
       "path": "src/app/sources/sources.css",
@@ -380,8 +380,8 @@
     },
     {
       "path": "src/components/home-world.tsx",
-      "bytes": 6473,
-      "sha256": "d1e902e0f0c9901276619d9bba2d8693c255bc6989d3cb14c9b94fb8799f445b"
+      "bytes": 6493,
+      "sha256": "55dad2418095d8be85d94ff2527b4a30b6c670d4c6e7a305fb02f5d126f12fc5"
     },
     {
       "path": "src/components/i18n.tsx",
@@ -494,6 +494,11 @@
       "sha256": "3d1611587f97fd384c5ffedf432597146001f05c9ae4245712bd50cf8734a10d"
     },
     {
+      "path": "src/components/seo-structured-data.tsx",
+      "bytes": 636,
+      "sha256": "cb791d8007f6108a5d03846cb126127433012c90fd4f32fdf625ae81ab94840b"
+    },
+    {
       "path": "src/components/shell.tsx",
       "bytes": 5719,
       "sha256": "5888102e2ce504c900b8d81adbe869d85d829fb7ec06097c3a84573870085bb5"
@@ -585,8 +590,8 @@
     },
     {
       "path": "src/lib/i18n/messages.ts",
-      "bytes": 64638,
-      "sha256": "2a9793aea5610548e0697cf3c5098d00ea81b0312b68eabbcb09f59803ad7e6d"
+      "bytes": 66778,
+      "sha256": "0acbc1d4e65989b632baa6eed9826b257fc1dc7184469c17f3acadf8ebb6ba7e"
     },
     {
       "path": "src/lib/i18n/routing.ts",
@@ -595,8 +600,8 @@
     },
     {
       "path": "src/lib/i18n/server.ts",
-      "bytes": 944,
-      "sha256": "67fd9156e0e2592f8f5a721aa0694274255c6a12733f4e4a7afdd6dba8c55069"
+      "bytes": 509,
+      "sha256": "0d4d8bc0615343fa5554af4d071cedb49d61c3a34782b737daaca986f416a673"
     },
     {
       "path": "src/lib/journey-catalog.ts",
@@ -685,8 +690,8 @@
     },
     {
       "path": "src/lib/release-mode.ts",
-      "bytes": 647,
-      "sha256": "0594bddcf90a766564866936386d59b7d2a6ab4026fb9b23b90f18c956fbcbcd"
+      "bytes": 744,
+      "sha256": "7f5c2d5a6cae6ed82026d00f499f88801e143463fe47d332ab6b805586aabd39"
     },
     {
       "path": "src/lib/released-snapshot-identity.ts",
@@ -697,6 +702,11 @@
       "path": "src/lib/released-snapshot.ts",
       "bytes": 2404,
       "sha256": "42d145583e68aabb655ceb7dd31feb728934fc917f35deb874dded3212228440"
+    },
+    {
+      "path": "src/lib/seo.ts",
+      "bytes": 8952,
+      "sha256": "bd9d857a868a1d424b3b98652f0fe705c610d63f0889924c6d00e85673521957"
     },
     {
       "path": "src/lib/station-navigation.ts",
@@ -755,13 +765,18 @@
     },
     {
       "path": "src/proxy.ts",
-      "bytes": 840,
-      "sha256": "e501928136f1b62253e8100c969dbace7cae4f79004423f7819ae7d41a8d1d31"
+      "bytes": 887,
+      "sha256": "40b4b6dbecdce079575a81bbde83f6dbe4644f619cdee10c9b1416342aa5ff26"
     },
     {
       "path": "tests/e2e/bilingual.spec.ts",
       "bytes": 17177,
       "sha256": "e20f3b2087fda379a365419ae5415f38b427f24586f5d833e6525b400ef30296"
+    },
+    {
+      "path": "tests/e2e/seo.spec.ts",
+      "bytes": 3749,
+      "sha256": "862b7f44ac2be3bc4585d4c8884217f0163e49ed43c1968d7d56fe27712779b1"
     },
     {
       "path": "tests/i18n.test.ts",
@@ -789,6 +804,11 @@
       "sha256": "e189c6301d662c8bf2beae7e5515fa06bfe98187a1b84e31a5837ab295fe3400"
     },
     {
+      "path": "tests/metadata.test.ts",
+      "bytes": 818,
+      "sha256": "2d2fc353b507375c9188d88cd176db333fd4416630ec8996f22b504e838696d1"
+    },
+    {
       "path": "tests/progress.test.ts",
       "bytes": 1508,
       "sha256": "e6b8d1f8b4a267dfc9959b9171b7ead114499082e4d30167c4b5c996b6b527c3"
@@ -797,6 +817,11 @@
       "path": "tests/reader-route.test.ts",
       "bytes": 827,
       "sha256": "1345be3aff3011c7ee231326f483ec5642fa8336056cde3a4c2334dfcbe375bf"
+    },
+    {
+      "path": "tests/seo.test.ts",
+      "bytes": 5285,
+      "sha256": "b20a7a273de54261b2bb9fbed13e1132edab9f8ca00ef457f38ad2ad5c052ec6"
     },
     {
       "path": "tests/station-navigation.test.ts",
