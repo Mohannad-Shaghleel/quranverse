@@ -20,8 +20,8 @@
     },
     {
       "path": "ci/playwright.config.ts",
-      "bytes": 543,
-      "sha256": "091ae3f3ceb6ddc5fe66e9b6088a94343efc6623d1a4c18a11aaa1d8029655f5"
+      "bytes": 748,
+      "sha256": "8455a2c2a04f1a2eb36f7c492e99a08bc8b4b24388c24de59273f8c932555eda"
     },
     {
       "path": "database/client.ts",
